@@ -1,0 +1,5 @@
+decision_id,action
+R1,stop offering the unsupported remote access feature
+R2,restrict access and add monitoring to reduce exposure
+R3,authorized owner knowingly retains the documented remaining risk
+R4,purchase a policy covering specified financial losses
