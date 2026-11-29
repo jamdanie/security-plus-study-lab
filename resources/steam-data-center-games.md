@@ -81,3 +81,7 @@ Use the [maintenance session](maintenance-session.md) alongside a supported repa
 ## Inspect a claim before automating a change
 
 Use the [evidence session](evidence-session.md) alongside a supported game setting or maintenance action. Our [control records](../labs/43-control-evidence/README.md) and [automation proposal](../labs/44-automation-review/README.md) supply offline conditions when the game lacks those features. A screenshot or game score does not prove current fleet-wide compliance.
+
+## Discuss the risk and reporting purpose
+
+Use the [risk and privacy session](risk-privacy-session.md) after a supported maintenance action or report view. The supplied [risk decisions](../labs/45-risk-response/README.md) and [report policy](../labs/46-report-minimization/README.md) are offline companion exercises. They do not claim either game implements risk approval, insurance coverage, or privacy controls.
