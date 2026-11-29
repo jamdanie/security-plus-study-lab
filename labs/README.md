@@ -77,3 +77,12 @@ Follow the [combined session](../resources/recovery-session.md), then try [quest
 | [44. Automation review](44-automation-review/README.md) | Offline design | Validate scope and record partial failures |
 
 [Session route](../resources/evidence-session.md) · [Questions 24](../practice-tests/evidence-and-automation-24.md)
+
+## Risk and privacy additions
+
+| Exercise | Format | Skill |
+|---|---|---|
+| [45. Risk response](45-risk-response/README.md) | Offline CSV | Distinguish action and remaining consequence |
+| [46. Report minimization](46-report-minimization/README.md) | Offline policy | Match shared fields to a stated purpose |
+
+[Session](../resources/risk-privacy-session.md) · [Questions 25](../practice-tests/risk-and-privacy-25.md)
