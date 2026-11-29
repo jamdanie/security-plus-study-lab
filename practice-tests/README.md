@@ -45,3 +45,7 @@ The applied tasks are original offline exercises, not replicas of CompTIA's perf
 ## Evidence and automation 24
 
 [Four original questions](evidence-and-automation-24.md) cover evidence scope, time limits, automation targets, and partial completion. Attempt the [session activities](../resources/evidence-session.md) before opening the hidden key. This is a targeted drill, not a weighted mock exam.
+
+## Risk and privacy 25
+
+[Four original questions](risk-and-privacy-25.md) cover risk responses and purpose-based report fields. Attempt the [session activities](../resources/risk-privacy-session.md) before opening the key. This is a targeted drill, not a weighted mock exam.
