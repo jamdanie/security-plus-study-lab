@@ -88,3 +88,7 @@ Record completion only after trying the activity. A [learning note](../study/han
 ## Inspect and automate
 
 [Control evidence](../labs/43-control-evidence/README.md) asks what a record establishes. [Automation review](../labs/44-automation-review/README.md) asks when a job must stop and how to report partial completion. Follow the [visual session](evidence-session.md), then try [questions 24](../practice-tests/evidence-and-automation-24.md). Both work offline.
+
+## Risk and privacy decisions
+
+[Risk response](../labs/45-risk-response/README.md) asks what a decision changes. [Report minimization](../labs/46-report-minimization/README.md) asks which fields are needed. Use the [visual session](risk-privacy-session.md) and [questions 25](../practice-tests/risk-and-privacy-25.md). Both activities work offline.
