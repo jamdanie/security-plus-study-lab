@@ -13,6 +13,10 @@ Prefer a sequence? Follow the [domain study routes](domain-routes.md). For a spe
 - [5. Program management and oversight](#5-program-management-and-oversight)
 - [Visual and hands-on learning](#visual-and-hands-on-learning)
 - [Quick reference and study tools](#quick-reference-and-study-tools)
+- [Recovery and communication](#recovery-and-communication-practice)
+- [Maintenance and access](#maintenance-and-access-review)
+- [Assessment and automation](#control-assessment-and-automation)
+- [Risk and privacy](#risk-and-privacy-practice)
 
 Sections use SY0-701 domain groupings for navigation. Topics can span domains; see the [objective map](exam-alignment.md) for partial connections and official weights. This is a contents page for available material, not a complete copy of the exam blueprint.
 
@@ -144,3 +148,10 @@ Questions are original. Class/textbook review questions are not redistributed. E
 - [Automation scope and failure review](../labs/44-automation-review/README.md)
 - [Visual session](../resources/evidence-session.md)
 - [Four review questions](../practice-tests/evidence-and-automation-24.md)
+
+## Risk and privacy practice
+
+- [Risk response decisions and CSV](../labs/45-risk-response/README.md)
+- [Report minimization](../labs/46-report-minimization/README.md)
+- [Visual session](../resources/risk-privacy-session.md)
+- [Four review questions](../practice-tests/risk-and-privacy-25.md)
