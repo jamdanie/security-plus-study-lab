@@ -86,3 +86,12 @@ Follow the [combined session](../resources/recovery-session.md), then try [quest
 | [46. Report minimization](46-report-minimization/README.md) | Offline policy | Match shared fields to a stated purpose |
 
 [Session](../resources/risk-privacy-session.md) · [Questions 25](../practice-tests/risk-and-privacy-25.md)
+
+## Data lifecycle additions
+
+| Exercise | Format | Skill |
+|---|---|---|
+| [47. Retention review](47-retention-review/README.md) | Offline CSV | Check period, hold, and disposition eligibility |
+| [48. Supplier exit](48-supplier-exit/README.md) | Offline evidence | Verify export content, usability, access, and disposition scope |
+
+[Session](../resources/data-lifecycle-session.md) · [Questions 26](../practice-tests/retention-and-exit-26.md)
