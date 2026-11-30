@@ -49,3 +49,7 @@ The applied tasks are original offline exercises, not replicas of CompTIA's perf
 ## Risk and privacy 25
 
 [Four original questions](risk-and-privacy-25.md) cover risk responses and purpose-based report fields. Attempt the [session activities](../resources/risk-privacy-session.md) before opening the key. This is a targeted drill, not a weighted mock exam.
+
+## Retention and exit 26
+
+[Four original questions](retention-and-exit-26.md) cover holds, disposal eligibility, export completeness, and integration access. Attempt the [session](../resources/data-lifecycle-session.md) before opening the hidden key. This drill is not a weighted mock exam.
