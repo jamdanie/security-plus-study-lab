@@ -29,7 +29,7 @@ Use the [question-based mission selector](resources/mission-selector.md) to choo
 
 Read the explanation, predict the worked example, and answer its hidden-answer check. Follow the section's exercise or question link. For an error or correct guess, explain why the nearest alternative does not meet the requirement.
 
-The [study index](study/README.md) now brings all twenty main guides and twenty-five practice sets into one place. Short pages add authentication factors, password storage, federation, certificate trust, data states, web attacks, mobile deployment, and local PowerShell event review.
+The [study index](study/README.md) now brings all twenty main guides and twenty-six practice sets into one place. Short pages add authentication factors, password storage, federation, certificate trust, data states, web attacks, mobile deployment, and local PowerShell event review.
 
 ## Asset tracking and disposal
 
@@ -56,6 +56,8 @@ Follow the [recovery and handoff session](resources/recovery-session.md) or the 
 Use the [evidence and automation session](resources/evidence-session.md) to assess control records and review a proposed automated change. The two original offline exercises support partial SY0-701 5.5 and 4.7 study.
 
 Try the [risk and privacy session](resources/risk-privacy-session.md) for risk-response decisions and a purpose-based report review. The supplied conditions support offline visual practice and [questions 25](practice-tests/risk-and-privacy-25.md).
+
+Use the [data lifecycle session](resources/data-lifecycle-session.md) to review retention records and supplier-exit evidence. The two offline exercises support partial SY0-701 5.1 and 5.3 practice with [questions 26](practice-tests/retention-and-exit-26.md).
 
 ## Hands-on practice
 
