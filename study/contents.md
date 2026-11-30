@@ -17,6 +17,7 @@ Prefer a sequence? Follow the [domain study routes](domain-routes.md). For a spe
 - [Maintenance and access](#maintenance-and-access-review)
 - [Assessment and automation](#control-assessment-and-automation)
 - [Risk and privacy](#risk-and-privacy-practice)
+- [Retention and supplier exit](#retention-and-supplier-exit)
 
 Sections use SY0-701 domain groupings for navigation. Topics can span domains; see the [objective map](exam-alignment.md) for partial connections and official weights. This is a contents page for available material, not a complete copy of the exam blueprint.
 
@@ -155,3 +156,10 @@ Questions are original. Class/textbook review questions are not redistributed. E
 - [Report minimization](../labs/46-report-minimization/README.md)
 - [Visual session](../resources/risk-privacy-session.md)
 - [Four review questions](../practice-tests/risk-and-privacy-25.md)
+
+## Retention and supplier exit
+
+- [Retention records and review](../labs/47-retention-review/README.md)
+- [Supplier exit verification](../labs/48-supplier-exit/README.md)
+- [Visual data lifecycle session](../resources/data-lifecycle-session.md)
+- [Four review questions](../practice-tests/retention-and-exit-26.md)
