@@ -85,3 +85,7 @@ Use the [evidence session](evidence-session.md) alongside a supported game setti
 ## Discuss the risk and reporting purpose
 
 Use the [risk and privacy session](risk-privacy-session.md) after a supported maintenance action or report view. The supplied [risk decisions](../labs/45-risk-response/README.md) and [report policy](../labs/46-report-minimization/README.md) are offline companion exercises. They do not claim either game implements risk approval, insurance coverage, or privacy controls.
+
+## Think through data left behind
+
+Use the [data lifecycle session](data-lifecycle-session.md) alongside a supported replacement or migration. Our [retention records](../labs/47-retention-review/README.md) and [supplier-exit evidence](../labs/48-supplier-exit/README.md) provide offline conditions when the product lacks those mechanisms. Deleting a game object does not demonstrate real data disposition.
