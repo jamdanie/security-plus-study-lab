@@ -92,3 +92,7 @@ Record completion only after trying the activity. A [learning note](../study/han
 ## Risk and privacy decisions
 
 [Risk response](../labs/45-risk-response/README.md) asks what a decision changes. [Report minimization](../labs/46-report-minimization/README.md) asks which fields are needed. Use the [visual session](risk-privacy-session.md) and [questions 25](../practice-tests/risk-and-privacy-25.md). Both activities work offline.
+
+## Keep, move, and retire data
+
+[Retention review](../labs/47-retention-review/README.md) asks whether a record is eligible for disposal. [Supplier exit](../labs/48-supplier-exit/README.md) asks whether data and access requirements have been met. Follow the [visual session](data-lifecycle-session.md) and try [questions 26](../practice-tests/retention-and-exit-26.md). Both work offline.
