@@ -79,6 +79,7 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [Maintenance and offboarding 23](../practice-tests/maintenance-and-offboarding-23.md) | 4 questions | Priority evidence and remaining access |
 | [Evidence and automation 24](../practice-tests/evidence-and-automation-24.md) | 4 questions | Scope, period, automation checks, and partial results |
 | [Risk and privacy 25](../practice-tests/risk-and-privacy-25.md) | 4 questions | Risk responses and purpose-limited report fields |
+| [Retention and exit 26](../practice-tests/retention-and-exit-26.md) | 4 questions | Holds, disposition eligibility, export validation, and access |
 
 These sets are original, have uneven topic coverage, and do not follow full exam-domain proportions. Scores do not predict an official result.
 
