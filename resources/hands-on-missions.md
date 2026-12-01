@@ -96,3 +96,7 @@ Record completion only after trying the activity. A [learning note](../study/han
 ## Keep, move, and retire data
 
 [Retention review](../labs/47-retention-review/README.md) asks whether a record is eligible for disposal. [Supplier exit](../labs/48-supplier-exit/README.md) asks whether data and access requirements have been met. Follow the [visual session](data-lifecycle-session.md) and try [questions 26](../practice-tests/retention-and-exit-26.md). Both work offline.
+
+## Check time and protect secrets
+
+[Certificate timelines](../labs/49-certificate-window/README.md) asks which time condition passes. [Secret handling](../labs/50-secret-handling/README.md) asks what belongs in logs and handoffs. Use the [visual session](trust-session.md) and [questions 27](../practice-tests/certificates-and-secrets-27.md). Both activities work offline.
