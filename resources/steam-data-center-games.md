@@ -89,3 +89,7 @@ Use the [risk and privacy session](risk-privacy-session.md) after a supported ma
 ## Think through data left behind
 
 Use the [data lifecycle session](data-lifecycle-session.md) alongside a supported replacement or migration. Our [retention records](../labs/47-retention-review/README.md) and [supplier-exit evidence](../labs/48-supplier-exit/README.md) provide offline conditions when the product lacks those mechanisms. Deleting a game object does not demonstrate real data disposition.
+
+## Check time and credential assumptions
+
+The [trust session](trust-session.md) offers a certificate timeline and credential-flow drawing. Use these supplied offline conditions when your game does not implement certificates or a secret store. A working service animation is not evidence that its certificate or credential lifecycle has been validated.
