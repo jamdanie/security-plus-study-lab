@@ -95,3 +95,12 @@ Follow the [combined session](../resources/recovery-session.md), then try [quest
 | [48. Supplier exit](48-supplier-exit/README.md) | Offline evidence | Verify export content, usability, access, and disposition scope |
 
 [Session](../resources/data-lifecycle-session.md) · [Questions 26](../practice-tests/retention-and-exit-26.md)
+
+## Trust and credential additions
+
+| Exercise | Format | Skill |
+|---|---|---|
+| [49. Certificate window](49-certificate-window/README.md) | Offline CSV | Evaluate dates and clock assumptions |
+| [50. Secret handling](50-secret-handling/README.md) | Offline policy | Distinguish credential values, references, and exposure response |
+
+[Session](../resources/trust-session.md) · [Questions 27](../practice-tests/certificates-and-secrets-27.md)
