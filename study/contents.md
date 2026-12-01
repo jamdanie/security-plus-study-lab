@@ -18,6 +18,7 @@ Prefer a sequence? Follow the [domain study routes](domain-routes.md). For a spe
 - [Assessment and automation](#control-assessment-and-automation)
 - [Risk and privacy](#risk-and-privacy-practice)
 - [Retention and supplier exit](#retention-and-supplier-exit)
+- [Certificate time and secrets](#certificate-time-and-secret-handling)
 
 Sections use SY0-701 domain groupings for navigation. Topics can span domains; see the [objective map](exam-alignment.md) for partial connections and official weights. This is a contents page for available material, not a complete copy of the exam blueprint.
 
@@ -163,3 +164,10 @@ Questions are original. Class/textbook review questions are not redistributed. E
 - [Supplier exit verification](../labs/48-supplier-exit/README.md)
 - [Visual data lifecycle session](../resources/data-lifecycle-session.md)
 - [Four review questions](../practice-tests/retention-and-exit-26.md)
+
+## Certificate time and secret handling
+
+- [Certificate windows and CSV](../labs/49-certificate-window/README.md)
+- [Secret-handling policy review](../labs/50-secret-handling/README.md)
+- [Visual trust session](../resources/trust-session.md)
+- [Four review questions](../practice-tests/certificates-and-secrets-27.md)
