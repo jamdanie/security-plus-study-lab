@@ -53,3 +53,7 @@ The applied tasks are original offline exercises, not replicas of CompTIA's perf
 ## Retention and exit 26
 
 [Four original questions](retention-and-exit-26.md) cover holds, disposal eligibility, export completeness, and integration access. Attempt the [session](../resources/data-lifecycle-session.md) before opening the hidden key. This drill is not a weighted mock exam.
+
+## Certificates and secrets 27
+
+[Four original questions](certificates-and-secrets-27.md) cover validity windows, limits of date checks, and secret-handling policy. Attempt the [session](../resources/trust-session.md) before opening the hidden key. This drill is not a weighted mock exam.
