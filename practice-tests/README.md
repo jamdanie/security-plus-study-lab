@@ -57,3 +57,7 @@ The applied tasks are original offline exercises, not replicas of CompTIA's perf
 ## Certificates and secrets 27
 
 [Four original questions](certificates-and-secrets-27.md) cover validity windows, limits of date checks, and secret-handling policy. Attempt the [session](../resources/trust-session.md) before opening the hidden key. This drill is not a weighted mock exam.
+
+## Power and dependencies 28
+
+[Six original questions](power-and-dependencies-28.md) cover failure demand, remaining service paths, shared upstream dependencies, and UPS purpose. Try the [interactive challenge](../tools/rack-power/README.md) or [paper version](../labs/51-power-failure/README.md) before opening the answer key. This is a targeted drill, not a weighted mock exam.
