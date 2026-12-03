@@ -4,6 +4,10 @@
 
 Several Steam listings use similar names. Match the title, developer, and app number before buying. These are paid games, not required study tools. Prices vary by region and sale.
 
+## Free interactive companion
+
+Try the original [rack power challenge](../tools/rack-power/README.md) before buying anything. Download the files, open the HTML locally, and compare normal operation with either feed failing. It has its own fictional rules and does not claim either Steam game implements this power model. A [paper version](../labs/51-power-failure/README.md), [explanation](../concepts/shared-power.md), and [six questions](../practice-tests/power-and-dependencies-28.md) support the same lesson.
+
 ## Two distinct listings
 
 | Listing | Developer | Store description, checked November 18, 2026 |
