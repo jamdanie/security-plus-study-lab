@@ -54,6 +54,10 @@ No. Neither an unexpected destination nor an unchanged cache establishes a gain 
 </details>
 
 
+## Continue with malware behaviors
+
+Use the [malware comparison](../concepts/malware-behaviors.md) when the question is about spread, host-file infection, a hidden function, concealment, or a trigger. The [evidence reveal game](../resources/malware-evidence-game.md) adds six fictional cases with staged clues; [questions 29](../practice-tests/malware-evidence-29.md) reviews the distinctions.
+
 ## Sources
 
 - [MITRE ATT&CK: Privilege Escalation](https://attack.mitre.org/tactics/TA0004/).
