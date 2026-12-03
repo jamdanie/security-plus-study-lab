@@ -1,6 +1,6 @@
 # Anki cards
 
-These fourteen public sets contain original questions. Each has three notes with choices, a reasoning cue, the answer, and explanations. They are separate from the private class/textbook deck.
+These fifteen public sets contain original questions. Each has three notes with choices, a reasoning cue, the answer, and explanations. They are separate from the private class/textbook deck.
 
 ## Choose a topic
 
@@ -20,6 +20,7 @@ These fourteen public sets contain original questions. Each has three notes with
 | Permissions and data | [Download source](permissions-and-data.txt) | [Temporary grants](../labs/31-temporary-access/README.md), [backup exposure](../labs/32-backup-exposure/README.md), [data handling](../labs/33-data-handling/README.md) |
 | Rack readiness | [Download source](rack-readiness.txt) | [Hardening](../labs/34-server-hardening/README.md), [patch validation](../labs/35-patch-validation/README.md), [alert tradeoffs](../labs/36-alert-tradeoffs/README.md) |
 | Layers and exceptions | [Download source](layers-and-exceptions.txt) | [Layered controls](../labs/37-layered-controls/README.md), [exception review](../labs/38-exception-review/README.md) |
+| Power and dependencies | [Download source](power-and-dependencies.txt) | [Interactive challenge](../tools/rack-power/README.md), [paper exercise](../labs/51-power-failure/README.md) |
 
 ## Import the cards
 
