@@ -1,0 +1,6 @@
+device,watts,service_role
+sw1,100,required with web1 for branch 1
+web1,300,required with sw1 for branch 1
+sw2,100,required with web2 for branch 2
+web2,300,required with sw2 for branch 2
+db,400,required for either branch
