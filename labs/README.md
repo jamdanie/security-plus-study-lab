@@ -104,3 +104,11 @@ Follow the [combined session](../resources/recovery-session.md), then try [quest
 | [50. Secret handling](50-secret-handling/README.md) | Offline policy | Distinguish credential values, references, and exposure response |
 
 [Session](../resources/trust-session.md) · [Questions 27](../practice-tests/certificates-and-secrets-27.md)
+
+## Power and service dependencies
+
+| Exercise | Format | Skill |
+|---|---|---|
+| [51. Power failure](51-power-failure/README.md) | Offline CSV or [interactive local challenge](../tools/rack-power/README.md) | Calculate transferred demand and trace complete service branches |
+
+[Concept explanation](../concepts/shared-power.md) · [Six questions](../practice-tests/power-and-dependencies-28.md) · [Three cards](../anki/power-and-dependencies.txt)
