@@ -29,7 +29,7 @@ Use the [question-based mission selector](resources/mission-selector.md) to choo
 
 Read the explanation, predict the worked example, and answer its hidden-answer check. Follow the section's exercise or question link. For an error or correct guess, explain why the nearest alternative does not meet the requirement.
 
-The [study index](study/README.md) now brings all twenty main guides and twenty-seven practice sets into one place. Short pages add authentication factors, password storage, federation, certificate trust, data states, web attacks, mobile deployment, and local PowerShell event review.
+The [study index](study/README.md) now brings all twenty main guides and twenty-eight practice sets into one place. Short pages add authentication factors, password storage, federation, certificate trust, data states, web attacks, mobile deployment, and local PowerShell event review.
 
 ## Asset tracking and disposal
 
@@ -37,29 +37,19 @@ The [study index](study/README.md) now brings all twenty main guides and twenty-
 
 ## Visual and gamified learning
 
-[Choose a free lab or optional paid game](resources/visual-and-gamified-learning.md). Watch packets in Packet Tracer, try a beginner challenge, or connect a Steam data center session to availability and asset concepts. Start with the [packet observation exercise](labs/18-packet-tracer-visual/README.md) or the [offline resilience drawing](labs/19-visual-resilience/README.md).
+Start with the free [interactive rack power challenge](tools/rack-power/README.md). Assign equipment to power feeds, compare independent failure cases, and explain why the service survives or stops. Download the files and open the HTML locally; GitHub's source preview does not run it.
 
-Follow the [hands-on missions](resources/hands-on-missions.md) for CyberChef, saved-capture Wireshark review, rack inventory, and change rehearsal. New [visual tool questions](practice-tests/visual-tools-15.md), [operations questions](practice-tests/operations-missions-16.md), and [Anki sets](anki/README.md) connect doing to review.
+| What you want to try | Open |
+|---|---|
+| Power dependencies without software | [Paper exercise and CSV](labs/51-power-failure/README.md) |
+| Explain the power calculation | [Short concept page](concepts/shared-power.md), [six questions](practice-tests/power-and-dependencies-28.md), [three cards](anki/power-and-dependencies.txt) |
+| A short exercise for a weak topic | [Question-based mission selector](resources/mission-selector.md) |
+| A visual networking tool or beginner challenge | [Free and gamified resources](resources/visual-and-gamified-learning.md) |
+| Optional Steam data center games | [Title comparison and companion exercises](resources/steam-data-center-games.md) |
+| A sequence of rack security decisions | [Rack security campaign](resources/rack-security-campaign.md) |
+| Every available exercise | [Exercise directory](labs/README.md) |
 
-The [next missions](resources/hands-on-missions.md#next-missions) cover shared service dependencies, guest policy, event timelines, and recovery validation. Use the [visual result reference](study/visual-lab-terms.md) and [six new questions](practice-tests/data-center-decisions-17.md) to check what each observation establishes.
-
-Try the [DoS and DDoS explanation](study-guides/denial-of-service.md), [reflection diagram and data](labs/28-reflection-evidence/README.md), [visitor-access review](labs/29-visitor-access/README.md), and [availability tabletop](labs/30-availability-tabletop/README.md). [Questions 18](practice-tests/availability-and-access-18.md) connects these activities to review.
-
-The [focused session challenges](resources/game-session-challenges.md) add temporary access, backup exposure, and data-handling decisions. Start with the [privilege guide](study-guides/privilege-decisions.md), then use [questions 19](practice-tests/permissions-and-data-19.md) to review the distinctions.
-
-Work through the [rack security mini campaign](resources/rack-security-campaign.md) for inventory, access, server hardening, patch verification, alert review, and recovery. [Questions 20](practice-tests/rack-readiness-20.md) and [cards](anki/rack-readiness.txt) connect the new missions to review.
-
-Try [layered controls](labs/37-layered-controls/README.md) and [exception review](labs/38-exception-review/README.md), then answer [questions 21](practice-tests/layers-and-exceptions-21.md). Both work offline with original supplied conditions.
-
-Follow the [recovery and handoff session](resources/recovery-session.md) or the [maintenance and access session](resources/maintenance-session.md) for newer offline scenarios and original review questions.
-
-Use the [evidence and automation session](resources/evidence-session.md) to assess control records and review a proposed automated change. The two original offline exercises support partial SY0-701 5.5 and 4.7 study.
-
-Try the [risk and privacy session](resources/risk-privacy-session.md) for risk-response decisions and a purpose-based report review. The supplied conditions support offline visual practice and [questions 25](practice-tests/risk-and-privacy-25.md).
-
-Use the [data lifecycle session](resources/data-lifecycle-session.md) to review retention records and supplier-exit evidence. The two offline exercises support partial SY0-701 5.1 and 5.3 practice with [questions 26](practice-tests/retention-and-exit-26.md).
-
-Try the [visual trust session](resources/trust-session.md) for certificate timelines and secret-handling decisions. Both exercises work offline and connect to [questions 27](practice-tests/certificates-and-secrets-27.md).
+The [full contents](study/contents.md) connects older and newer sessions, including recovery, offboarding, automation, privacy, retention, certificates, and secrets. Optional game observations are starting points for study; the supplied offline exercises have their own conditions.
 
 ## Hands-on practice
 
@@ -69,7 +59,7 @@ Try [PowerShell file hashing](labs/01-file-hashing/README.md), the [Python hash 
 
 The objective reference is SY0-701 version 5.0; confirm your exam registration uses that code. Coverage is partial. The existing short question sets are not full weighted mock exams, and their scores do not establish readiness.
 
-Exercises remain ready to try unless a learner records actual results. A performance-style task here is an original offline exercise, not a reproduction of CompTIA's interface. The website, hosted services, and automated GitHub workflow are not implemented.
+Exercises remain ready to try unless a learner records actual results. A performance-style task here is an original offline exercise, not a reproduction of CompTIA's interface. The rack power challenge runs locally. A hosted website, hosted services, and an automated GitHub workflow are not implemented.
 
 ## Textbook and sources
 
