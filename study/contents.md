@@ -38,6 +38,7 @@ Sections use SY0-701 domain groupings for navigation. Topics can span domains; s
 
 | Topic | Read | Try | Questions | Cards |
 |---|---|---|---|---|
+| Malware: spread, infection, concealment, triggers, payload | [Explanation](../concepts/malware-behaviors.md) | [Case records](../labs/52-malware-evidence/README.md), [reveal game](../resources/malware-evidence-game.md) | [Practice](../practice-tests/malware-evidence-29.md) | [Anki](../anki/malware-evidence.txt) |
 | DoS, DDoS, reflection, amplification | [Explanation](../study-guides/denial-of-service.md) | [Exercise](../labs/28-reflection-evidence/README.md) | [Practice](../practice-tests/availability-and-access-18.md) | [Anki](../anki/availability-and-access.txt) |
 | Phishing | [Explanation](../study-guides/phishing.md) | [Exercise](../labs/09-message-triage/README.md) | [Practice](../practice-tests/mixed-01.md) | — |
 | Attack evidence and poisoning | [Explanation](../study-guides/attack-patterns.md) | [Exercise](../labs/13-attack-evidence/README.md) | [Practice](../practice-tests/attack-patterns-08.md) | — |
@@ -82,6 +83,7 @@ Sections use SY0-701 domain groupings for navigation. Topics can span domains; s
 
 | Need | Open |
 |---|---|
+| Reveal malware clues alone or with a partner | [Evidence game](../resources/malware-evidence-game.md), [case records and CSV](../labs/52-malware-evidence/README.md) |
 | Choose a free challenge or visual tool | [Learning resource directory](../resources/visual-and-gamified-learning.md) |
 | Compare similarly named paid Steam games | [Data center game guide](../resources/steam-data-center-games.md) |
 | Watch network events step by step | [Packet Tracer exercise](../labs/18-packet-tracer-visual/README.md) |
