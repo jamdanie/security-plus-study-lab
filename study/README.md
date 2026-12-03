@@ -49,6 +49,7 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [Web attacks](../concepts/web-attack-distinctions.md) | Partial SY0-701 2.3, 2.4 |
 | [PowerShell](../concepts/powershell-log-review.md) | Partial SY0-701 4.9 |
 | [Mobile deployment](../concepts/mobile-deployment.md) | Partial SY0-701 4.1 |
+| [Shared power dependencies](../concepts/shared-power.md) | Partial SY0-701 3.4 |
 
 ## Choose a practice set
 
@@ -81,10 +82,13 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [Risk and privacy 25](../practice-tests/risk-and-privacy-25.md) | 4 questions | Risk responses and purpose-limited report fields |
 | [Retention and exit 26](../practice-tests/retention-and-exit-26.md) | 4 questions | Holds, disposition eligibility, export validation, and access |
 | [Certificates and secrets 27](../practice-tests/certificates-and-secrets-27.md) | 4 questions | Validity dates and credential-handling decisions |
+| [Power and dependencies 28](../practice-tests/power-and-dependencies-28.md) | 6 questions | Failure demand, service paths, shared supply, and UPS purpose |
 
 These sets are original, have uneven topic coverage, and do not follow full exam-domain proportions. Scores do not predict an official result.
 
 ## Practice by doing
+
+Try the [local interactive rack challenge](../tools/rack-power/README.md) or its [paper version](../labs/51-power-failure/README.md). Compare normal demand and either feed failing, then explain remaining shared dependencies.
 
 [Hands-on missions](../resources/hands-on-missions.md) connects supplied-text browser work, saved packet analysis, fictional rack records, and change rehearsal. Each has an explanation and a stated evidence limit. Use the linked questions and [new card sets](../anki/README.md) after attempting the activities.
 
