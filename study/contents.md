@@ -19,6 +19,7 @@ Prefer a sequence? Follow the [domain study routes](domain-routes.md). For a spe
 - [Risk and privacy](#risk-and-privacy-practice)
 - [Retention and supplier exit](#retention-and-supplier-exit)
 - [Certificate time and secrets](#certificate-time-and-secret-handling)
+- [Power and service dependencies](#power-and-service-dependencies)
 
 Sections use SY0-701 domain groupings for navigation. Topics can span domains; see the [objective map](exam-alignment.md) for partial connections and official weights. This is a contents page for available material, not a complete copy of the exam blueprint.
 
@@ -46,6 +47,7 @@ Sections use SY0-701 domain groupings for navigation. Topics can span domains; s
 
 | Topic | Read | Try | Questions | Cards |
 |---|---|---|---|---|
+| Shared power dependencies | [Explanation](../concepts/shared-power.md) | [Paper exercise](../labs/51-power-failure/README.md), [interactive challenge](../tools/rack-power/README.md) | [Practice](../practice-tests/power-and-dependencies-28.md) | [Anki](../anki/power-and-dependencies.txt) |
 | Cloud responsibility | [Explanation](../study-guides/cloud-responsibility.md) | [Exercise](../labs/10-cloud-responsibility/README.md) | [Practice](../practice-tests/cloud-05.md) | — |
 | Data states | [Explanation](../concepts/data-states.md) | — | [Practice](../practice-tests/concept-review-10.md) | — |
 | Backup and recovery | [Explanation](../study-guides/backup-and-recovery.md) | [Exercise](../labs/08-recovery-objectives/README.md) | [Practice](../practice-tests/mixed-01.md) | [Anki](../anki/backup-and-recovery.txt) |
@@ -171,3 +173,11 @@ Questions are original. Class/textbook review questions are not redistributed. E
 - [Secret-handling policy review](../labs/50-secret-handling/README.md)
 - [Visual trust session](../resources/trust-session.md)
 - [Four review questions](../practice-tests/certificates-and-secrets-27.md)
+
+## Power and service dependencies
+
+- [Interactive local rack challenge and download instructions](../tools/rack-power/README.md)
+- [Paper exercise and device CSV](../labs/51-power-failure/README.md)
+- [Why two feeds can still fail the requirement](../concepts/shared-power.md)
+- [Six original review questions](../practice-tests/power-and-dependencies-28.md)
+- [Three Anki cards](../anki/power-and-dependencies.txt)
