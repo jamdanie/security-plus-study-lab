@@ -61,3 +61,7 @@ The applied tasks are original offline exercises, not replicas of CompTIA's perf
 ## Power and dependencies 28
 
 [Six original questions](power-and-dependencies-28.md) cover failure demand, remaining service paths, shared upstream dependencies, and UPS purpose. Try the [interactive challenge](../tools/rack-power/README.md) or [paper version](../labs/51-power-failure/README.md) before opening the answer key. This is a targeted drill, not a weighted mock exam.
+
+## Malware evidence 29
+
+[Six original questions](malware-evidence-29.md) cover overlapping labels, replication, host-file infection, concealment evidence, conditional triggers, and unsupported conclusions. Try the [reveal game](../resources/malware-evidence-game.md) or [case records](../labs/52-malware-evidence/README.md) first. Explanations cover every option; this is a targeted drill, not a weighted mock exam.
