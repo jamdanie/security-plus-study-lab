@@ -29,7 +29,7 @@ Use the [question-based mission selector](resources/mission-selector.md) to choo
 
 Read the explanation, predict the worked example, and answer its hidden-answer check. Follow the section's exercise or question link. For an error or correct guess, explain why the nearest alternative does not meet the requirement.
 
-The [study index](study/README.md) now brings all twenty main guides and twenty-eight practice sets into one place. Short pages add authentication factors, password storage, federation, certificate trust, data states, web attacks, mobile deployment, and local PowerShell event review.
+The [study index](study/README.md) now brings all twenty main guides and twenty-nine practice sets into one place. Short pages add authentication factors, password storage, federation, certificate trust, data states, web attacks, mobile deployment, and local PowerShell event review.
 
 ## Asset tracking and disposal
 
@@ -41,6 +41,7 @@ Start with the free [interactive rack power challenge](tools/rack-power/README.m
 
 | What you want to try | Open |
 |---|---|
+| A malware clue game, solo or with a partner | [Evidence reveal game](resources/malware-evidence-game.md), [six questions](practice-tests/malware-evidence-29.md) |
 | Power dependencies without software | [Paper exercise and CSV](labs/51-power-failure/README.md) |
 | Explain the power calculation | [Short concept page](concepts/shared-power.md), [six questions](practice-tests/power-and-dependencies-28.md), [three cards](anki/power-and-dependencies.txt) |
 | A short exercise for a weak topic | [Question-based mission selector](resources/mission-selector.md) |
