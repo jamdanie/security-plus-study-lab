@@ -49,6 +49,7 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [Web attacks](../concepts/web-attack-distinctions.md) | Partial SY0-701 2.3, 2.4 |
 | [PowerShell](../concepts/powershell-log-review.md) | Partial SY0-701 4.9 |
 | [Mobile deployment](../concepts/mobile-deployment.md) | Partial SY0-701 4.1 |
+| [Malware behaviors](../concepts/malware-behaviors.md) | Partial SY0-701 2.4 |
 | [Shared power dependencies](../concepts/shared-power.md) | Partial SY0-701 3.4 |
 
 ## Choose a practice set
@@ -83,10 +84,13 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [Retention and exit 26](../practice-tests/retention-and-exit-26.md) | 4 questions | Holds, disposition eligibility, export validation, and access |
 | [Certificates and secrets 27](../practice-tests/certificates-and-secrets-27.md) | 4 questions | Validity dates and credential-handling decisions |
 | [Power and dependencies 28](../practice-tests/power-and-dependencies-28.md) | 6 questions | Failure demand, service paths, shared supply, and UPS purpose |
+| [Malware evidence 29](../practice-tests/malware-evidence-29.md) | 6 questions | Replication, host infection, hidden functions, triggers, and evidence limits |
 
 These sets are original, have uneven topic coverage, and do not follow full exam-domain proportions. Scores do not predict an official result.
 
 ## Practice by doing
+
+Play the [malware evidence reveal game](../resources/malware-evidence-game.md) alone or with a partner. Use the [fictional CSV records](../labs/52-malware-evidence/README.md) to revise a claim after a new clue.
 
 Try the [local interactive rack challenge](../tools/rack-power/README.md) or its [paper version](../labs/51-power-failure/README.md). Compare normal demand and either feed failing, then explain remaining shared dependencies.
 
