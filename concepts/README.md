@@ -12,7 +12,8 @@ Use these when you need to separate closely related ideas before returning to a 
 | [Web attack distinctions](web-attack-distinctions.md) | Which interpreter handles the untrusted input? |
 | [PowerShell log review](powershell-log-review.md) | What can a small event sample actually establish? |
 | [Mobile deployment](mobile-deployment.md) | What removal action is authorized and supported? |
+| [Shared power dependencies](shared-power.md) | Does the surviving feed carry a complete service within capacity? |
 
-Each page includes an example and a check for understanding. Try [Concept review 10](../practice-tests/concept-review-10.md) after reading, or use [Requirement review 12](../practice-tests/requirement-review-12.md) to practice selecting the right question to answer.
+Each page includes an example and a check for understanding. Try [Concept review 10](../practice-tests/concept-review-10.md) for the original eight concepts; use [Power and dependencies 28](../practice-tests/power-and-dependencies-28.md) for shared power. Use [Requirement review 12](../practice-tests/requirement-review-12.md) to practice selecting the right question to answer.
 
 [Full table of contents](../study/contents.md)
