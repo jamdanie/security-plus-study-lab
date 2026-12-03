@@ -6,6 +6,14 @@ Pick one row, attempt the activity, and explain your decision before opening its
 
 | Your question | Start here | Review afterward |
 |---|---|---|
+| Will the service survive either power-feed failure? | [Interactive rack challenge](../tools/rack-power/README.md) or [paper version](../labs/51-power-failure/README.md) | [Questions 28](../practice-tests/power-and-dependencies-28.md) |
+| Is a certificate within its validity window? | [Certificate window](../labs/49-certificate-window/README.md) | [Questions 27](../practice-tests/certificates-and-secrets-27.md) |
+| Does a retention hold change disposal eligibility? | [Retention review](../labs/47-retention-review/README.md) | [Questions 26](../practice-tests/retention-and-exit-26.md) |
+| Which fields belong in this shared report? | [Report minimization](../labs/46-report-minimization/README.md) | [Questions 25](../practice-tests/risk-and-privacy-25.md) |
+| Should this automated change stop or continue? | [Automation review](../labs/44-automation-review/README.md) | [Questions 24](../practice-tests/evidence-and-automation-24.md) |
+| Does this record demonstrate the control worked? | [Control evidence](../labs/43-control-evidence/README.md) | [Questions 24](../practice-tests/evidence-and-automation-24.md) |
+| Does disabling one account finish offboarding? | [Offboarding review](../labs/42-offboarding-review/README.md) | [Questions 23](../practice-tests/maintenance-and-offboarding-23.md) |
+| Which service dependency should recover first? | [Recovery priority](../labs/39-recovery-priority/README.md) | [Questions 22](../practice-tests/recovery-and-handoff-22.md) |
 | Why doesn't passing one check grant access? | [Layered controls](../labs/37-layered-controls/README.md) | [Questions 21](../practice-tests/layers-and-exceptions-21.md) |
 | Can an old approval justify a current deviation? | [Exception review](../labs/38-exception-review/README.md) | [Questions 21](../practice-tests/layers-and-exceptions-21.md) |
 | Did the installed patch take effect? | [Patch validation](../labs/35-patch-validation/README.md) | [Questions 20](../practice-tests/rack-readiness-20.md) |
@@ -17,7 +25,7 @@ Pick one row, attempt the activity, and explain your decision before opening its
 
 ## Choose your format
 
-All rows except Wireshark work offline with supplied conditions. Wireshark needs its application and a saved sample. For a broader visual project, follow the [rack campaign](rack-security-campaign.md). For optional paid games, use the [title comparison](steam-data-center-games.md).
+Every route has an offline option with supplied conditions except Wireshark. The interactive rack challenge needs a local browser with JavaScript; its paper alternative needs no software. Wireshark needs its application and a saved sample. For a broader visual project, follow the [rack campaign](rack-security-campaign.md). For optional paid games, use the [title comparison](steam-data-center-games.md).
 
 ## Decide what to revisit
 
