@@ -112,3 +112,11 @@ Follow the [combined session](../resources/recovery-session.md), then try [quest
 | [51. Power failure](51-power-failure/README.md) | Offline CSV or [interactive local challenge](../tools/rack-power/README.md) | Calculate transferred demand and trace complete service branches |
 
 [Concept explanation](../concepts/shared-power.md) · [Six questions](../practice-tests/power-and-dependencies-28.md) · [Three cards](../anki/power-and-dependencies.txt)
+
+## Malware evidence practice
+
+| Exercise | Format | Skill |
+|---|---|---|
+| [52. Malware evidence](52-malware-evidence/README.md) | Offline CSV and [reveal game](../resources/malware-evidence-game.md) | Distinguish replication, infection, concealment, triggers, and payload evidence |
+
+[Concept explanation](../concepts/malware-behaviors.md) · [Six questions](../practice-tests/malware-evidence-29.md) · [Three cards](../anki/malware-evidence.txt)
