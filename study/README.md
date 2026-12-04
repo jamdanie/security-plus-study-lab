@@ -50,6 +50,7 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [PowerShell](../concepts/powershell-log-review.md) | Partial SY0-701 4.9 |
 | [Mobile deployment](../concepts/mobile-deployment.md) | Partial SY0-701 4.1 |
 | [Malware behaviors](../concepts/malware-behaviors.md) | Partial SY0-701 2.4 |
+| [Recovery-site readiness](../concepts/recovery-sites.md) | Partial SY0-701 3.4 |
 | [Shared power dependencies](../concepts/shared-power.md) | Partial SY0-701 3.4 |
 
 ## Choose a practice set
@@ -85,10 +86,13 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [Certificates and secrets 27](../practice-tests/certificates-and-secrets-27.md) | 4 questions | Validity dates and credential-handling decisions |
 | [Power and dependencies 28](../practice-tests/power-and-dependencies-28.md) | 6 questions | Failure demand, service paths, shared supply, and UPS purpose |
 | [Malware evidence 29](../practice-tests/malware-evidence-29.md) | 6 questions | Replication, host infection, hidden functions, triggers, and evidence limits |
+| [Recovery sites 30](../practice-tests/recovery-sites-30.md) | 6 questions | Hot, warm, cold, recovery clocks, and constraint checks |
 
 These sets are original, have uneven topic coverage, and do not follow full exam-domain proportions. Scores do not predict an official result.
 
 ## Practice by doing
+
+Try the [recovery-site selection game](../resources/recovery-site-game.md): compare five fictional candidates, change the business requirements, and explain why a readiness label does not settle every constraint. Use the [candidate CSV and worked table](../labs/53-recovery-site-selection/README.md) for paper or spreadsheet practice.
 
 Play the [malware evidence reveal game](../resources/malware-evidence-game.md) alone or with a partner. Use the [fictional CSV records](../labs/52-malware-evidence/README.md) to revise a claim after a new clue.
 
