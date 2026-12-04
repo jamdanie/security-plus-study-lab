@@ -8,11 +8,12 @@ If a page of definitions isn't clicking, choose one concept and watch it happen.
 
 | Activity | Requirements | What to practice |
 |---|---|---|
+| [Recovery-site selection game](recovery-site-game.md) | Paper or a screen; solo or with a partner | Select candidates using time, data, and capacity constraints |
 | [Malware evidence reveal game](malware-evidence-game.md) | Paper or a screen; solo or with a partner | Revise a classification when a new clue arrives |
 | [Interactive rack power challenge](../tools/rack-power/README.md) | Download the repo and open the HTML in a browser with JavaScript | Compare normal demand and either feed failing |
 | [Paper power exercise](../labs/51-power-failure/README.md) | Supplied CSV or text | Trace capacity and complete service dependencies |
 
-These activities are free original study material. They use fictional conditions and do not need a paid game. The rack challenge is local HTML; GitHub's source preview does not run it. The reveal game works directly from the linked case pages.
+These activities are free original study material. They use fictional conditions and do not need a paid game. The rack challenge is local HTML; GitHub's source preview does not run it. The reveal and site-selection games work directly from their linked case pages.
 
 ## Pick the experience you want
 
