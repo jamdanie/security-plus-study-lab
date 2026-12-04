@@ -1,0 +1,6 @@
+site_id,readiness,recovery_minutes,data_age_minutes,tested_concurrent_users
+A,hot,40,10,120
+B,hot,20,60,120
+C,warm,70,10,60
+D,warm,90,15,100
+E,cold,480,5,120
