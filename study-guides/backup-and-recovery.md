@@ -45,6 +45,12 @@ Yes under these assumptions: the data point is 20 minutes old and recovery takes
 </details>
 
 
+## Choose a recovery location
+
+Use the [hot, warm, and cold site explanation](../concepts/recovery-sites.md) to compare readiness. Then try the [five-candidate exercise](../labs/53-recovery-site-selection/README.md) or [four-round selection game](../resources/recovery-site-game.md). Compare recovery duration, usable data age, and tested user capacity separately; a readiness label does not establish that all three requirements pass.
+
+[Six review questions](../practice-tests/recovery-sites-30.md) · [Three Anki cards](../anki/recovery-sites.txt)
+
 ## Sources
 
 - [NIST: Recovery point objective](https://csrc.nist.gov/glossary/term/recovery_point_objective).
