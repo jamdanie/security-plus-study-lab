@@ -65,3 +65,7 @@ The applied tasks are original offline exercises, not replicas of CompTIA's perf
 ## Malware evidence 29
 
 [Six original questions](malware-evidence-29.md) cover overlapping labels, replication, host-file infection, concealment evidence, conditional triggers, and unsupported conclusions. Try the [reveal game](../resources/malware-evidence-game.md) or [case records](../labs/52-malware-evidence/README.md) first. Explanations cover every option; this is a targeted drill, not a weighted mock exam.
+
+## Recovery sites 30
+
+[Six original questions](recovery-sites-30.md) cover hot, warm, and cold readiness, independent recovery constraints, inclusive boundaries, and the two recovery clocks. Try the [site-selection game](../resources/recovery-site-game.md) or [candidate exercise](../labs/53-recovery-site-selection/README.md) first. Every option has an explanation. This is a targeted drill, not a weighted mock exam.
