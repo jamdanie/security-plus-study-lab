@@ -48,6 +48,7 @@ Sections use SY0-701 domain groupings for navigation. Topics can span domains; s
 
 | Topic | Read | Try | Questions | Cards |
 |---|---|---|---|---|
+| Hot, warm, and cold recovery sites | [Explanation](../concepts/recovery-sites.md) | [Candidate CSV and exercise](../labs/53-recovery-site-selection/README.md), [selection game](../resources/recovery-site-game.md) | [Practice](../practice-tests/recovery-sites-30.md) | [Anki](../anki/recovery-sites.txt) |
 | Shared power dependencies | [Explanation](../concepts/shared-power.md) | [Paper exercise](../labs/51-power-failure/README.md), [interactive challenge](../tools/rack-power/README.md) | [Practice](../practice-tests/power-and-dependencies-28.md) | [Anki](../anki/power-and-dependencies.txt) |
 | Cloud responsibility | [Explanation](../study-guides/cloud-responsibility.md) | [Exercise](../labs/10-cloud-responsibility/README.md) | [Practice](../practice-tests/cloud-05.md) | — |
 | Data states | [Explanation](../concepts/data-states.md) | — | [Practice](../practice-tests/concept-review-10.md) | — |
@@ -84,6 +85,7 @@ Sections use SY0-701 domain groupings for navigation. Topics can span domains; s
 | Need | Open |
 |---|---|
 | Reveal malware clues alone or with a partner | [Evidence game](../resources/malware-evidence-game.md), [case records and CSV](../labs/52-malware-evidence/README.md) |
+| Select a recovery site under changing requirements | [Paper game](../resources/recovery-site-game.md), [candidate records](../labs/53-recovery-site-selection/README.md) |
 | Choose a free challenge or visual tool | [Learning resource directory](../resources/visual-and-gamified-learning.md) |
 | Compare similarly named paid Steam games | [Data center game guide](../resources/steam-data-center-games.md) |
 | Watch network events step by step | [Packet Tracer exercise](../labs/18-packet-tracer-visual/README.md) |
