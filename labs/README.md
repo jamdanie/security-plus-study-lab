@@ -120,3 +120,11 @@ Follow the [combined session](../resources/recovery-session.md), then try [quest
 | [52. Malware evidence](52-malware-evidence/README.md) | Offline CSV and [reveal game](../resources/malware-evidence-game.md) | Distinguish replication, infection, concealment, triggers, and payload evidence |
 
 [Concept explanation](../concepts/malware-behaviors.md) · [Six questions](../practice-tests/malware-evidence-29.md) · [Three cards](../anki/malware-evidence.txt)
+
+## Recovery-site selection
+
+| Exercise | Format | Skill |
+|---|---|---|
+| [53. Recovery-site selection](53-recovery-site-selection/README.md) | Offline CSV and [four-round game](../resources/recovery-site-game.md) | Compare readiness, recovery duration, usable data age, and tested user capacity |
+
+[Concept explanation](../concepts/recovery-sites.md) · [Six questions](../practice-tests/recovery-sites-30.md) · [Three cards](../anki/recovery-sites.txt)
