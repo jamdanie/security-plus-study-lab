@@ -6,6 +6,7 @@ Pick one row, attempt the activity, and explain your decision before opening its
 
 | Your question | Start here | Review afterward |
 |---|---|---|
+| Does a hot-site label mean all recovery requirements pass? | [Site-selection game](recovery-site-game.md) and [candidate table](../labs/53-recovery-site-selection/README.md) | [Questions 30](../practice-tests/recovery-sites-30.md) |
 | Does this clue identify malware or only a symptom? | [Evidence reveal game](malware-evidence-game.md) and [case records](../labs/52-malware-evidence/README.md) | [Questions 29](../practice-tests/malware-evidence-29.md) |
 | Will the service survive either power-feed failure? | [Interactive rack challenge](../tools/rack-power/README.md) or [paper version](../labs/51-power-failure/README.md) | [Questions 28](../practice-tests/power-and-dependencies-28.md) |
 | Is a certificate within its validity window? | [Certificate window](../labs/49-certificate-window/README.md) | [Questions 27](../practice-tests/certificates-and-secrets-27.md) |
