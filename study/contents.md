@@ -61,6 +61,7 @@ Sections use SY0-701 domain groupings for navigation. Topics can span domains; s
 |---|---|---|---|---|
 | Asset lifecycle | [Explanation](../study-guides/asset-lifecycle.md) | [Exercise](../labs/15-asset-disposition/README.md) | [Practice](../practice-tests/assets-13.md) | — |
 | Privilege scope, time, and approval | [Explanation](../study-guides/privilege-decisions.md) | [Exercise](../labs/31-temporary-access/README.md) | [Practice](../practice-tests/permissions-and-data-19.md) | [Anki](../anki/permissions-and-data.txt) |
+| Attribute-based request decisions | [Explanation](../concepts/access-policy-decisions.md) | [Worksheet and CSV](../labs/55-access-policy/README.md), [paper game](../resources/access-policy-game.md) | [Practice](../practice-tests/access-policy-32.md) | — |
 | Identity and permissions | [Explanation](../study-guides/identity-and-access.md) | [Exercise](../labs/02-access-review/README.md) | [Practice](../practice-tests/applied-review-04.md) | [Anki](../anki/identity-and-access.txt) |
 | Multifactor authentication | [Explanation](../concepts/multifactor-authentication.md) | — | [Practice](../practice-tests/concept-review-10.md) | — |
 | Single sign-on | [Explanation](../concepts/single-sign-on.md) | — | [Practice](../practice-tests/concept-review-10.md) | — |
