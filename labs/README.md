@@ -132,3 +132,7 @@ Follow the [combined session](../resources/recovery-session.md), then try [quest
 ## Security control failure paths
 
 [54. Failure-path exercise and CSV](54-failure-paths/README.md) compares an unfiltered bypass, a closed path, a filtering standby, and passive sensor loss. Use the [paper traffic game](../resources/failure-path-game.md), then [six questions](../practice-tests/failure-modes-31.md). Partial SY0-701 3.2.
+
+## Access-policy decisions
+
+[55. Request worksheet and CSV](55-access-policy/README.md) evaluates eight fictional requests against role, device, resource, action, and time conditions. Use the [paper policy game](../resources/access-policy-game.md), then [six questions](../practice-tests/access-policy-32.md). Partial SY0-701 4.6.
