@@ -1,0 +1,5 @@
+case_id,failed_component,post_failure_path,policy_enforced_on_path,approved_web_result,prohibited_admin_result
+A,primary_inline_filter,unfiltered_bypass,no,passes,passes
+B,primary_inline_filter,closed_path,no_forwarding,blocked,blocked
+C,primary_inline_filter,standby_filter,yes,passes,blocked
+D,passive_sensor,original_forwarding_filter,yes,passes,blocked
