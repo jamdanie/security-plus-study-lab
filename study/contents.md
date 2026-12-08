@@ -48,6 +48,7 @@ Sections use SY0-701 domain groupings for navigation. Topics can span domains; s
 
 | Topic | Read | Try | Questions | Cards |
 |---|---|---|---|---|
+| Fail-open, fail-closed, and failover | [Explanation](../concepts/failure-modes.md) | [Path records](../labs/54-failure-paths/README.md), [paper game](../resources/failure-path-game.md) | [Practice](../practice-tests/failure-modes-31.md) | — |
 | Hot, warm, and cold recovery sites | [Explanation](../concepts/recovery-sites.md) | [Candidate CSV and exercise](../labs/53-recovery-site-selection/README.md), [selection game](../resources/recovery-site-game.md) | [Practice](../practice-tests/recovery-sites-30.md) | [Anki](../anki/recovery-sites.txt) |
 | Shared power dependencies | [Explanation](../concepts/shared-power.md) | [Paper exercise](../labs/51-power-failure/README.md), [interactive challenge](../tools/rack-power/README.md) | [Practice](../practice-tests/power-and-dependencies-28.md) | [Anki](../anki/power-and-dependencies.txt) |
 | Cloud responsibility | [Explanation](../study-guides/cloud-responsibility.md) | [Exercise](../labs/10-cloud-responsibility/README.md) | [Practice](../practice-tests/cloud-05.md) | — |
