@@ -52,6 +52,7 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [Malware behaviors](../concepts/malware-behaviors.md) | Partial SY0-701 2.4 |
 | [Recovery-site readiness](../concepts/recovery-sites.md) | Partial SY0-701 3.4 |
 | [Network failure modes](../concepts/failure-modes.md) | Partial SY0-701 3.2 |
+| [Access-policy decisions](../concepts/access-policy-decisions.md) | Partial SY0-701 4.6 |
 | [Shared power dependencies](../concepts/shared-power.md) | Partial SY0-701 3.4 |
 
 ## Choose a practice set
@@ -89,6 +90,7 @@ Each guide links its related exercises or questions. Sources appear on the guide
 | [Malware evidence 29](../practice-tests/malware-evidence-29.md) | 6 questions | Replication, host infection, hidden functions, triggers, and evidence limits |
 | [Recovery sites 30](../practice-tests/recovery-sites-30.md) | 6 questions | Hot, warm, cold, recovery clocks, and constraint checks |
 | [Failure modes 31](../practice-tests/failure-modes-31.md) | 6 questions | Bypass, closed paths, filtering standby, and passive sensor loss |
+| [Access policy 32](../practice-tests/access-policy-32.md) | 6 questions | Complete requests, unknown attributes, time boundaries, and enforcement |
 
 These sets are original, have uneven topic coverage, and do not follow full exam-domain proportions. Scores do not predict an official result.
 
