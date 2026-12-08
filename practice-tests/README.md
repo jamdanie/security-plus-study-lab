@@ -73,3 +73,7 @@ The applied tasks are original offline exercises, not replicas of CompTIA's perf
 ## Failure modes 31
 
 [Six original questions](failure-modes-31.md) cover fail-open, fail-closed, failover validation, and passive sensor loss. Try the [path exercise](../labs/54-failure-paths/README.md) or [paper game](../resources/failure-path-game.md) first. Answers explain every option; this is a focused drill, not a weighted mock exam.
+
+## Access policy 32
+
+[Six original questions](access-policy-32.md) cover complete request evaluation, unknown attributes, exact time boundaries, action scope, and service-side enforcement. Try the [worksheet](../labs/55-access-policy/README.md) or [paper game](../resources/access-policy-game.md) first. Each option has an explanation; this is a focused drill, not a weighted mock exam.
