@@ -1,0 +1,49 @@
+# 55. Evaluate the complete access request
+
+Status: ready to try. This offline exercise uses eight fictional records. No real identities, credentials, or service calls are involved.
+
+[Policy explanation](../../concepts/access-policy-decisions.md) · [Paper game](../../resources/access-policy-game.md) · [Questions 32](../../practice-tests/access-policy-32.md)
+
+## Supplied policy
+
+All requests have already authenticated. Allow only when role is operator, device is managed, assigned rack equals requested rack, action is read, and the policy-clock hour is at least 9 but less than 17. Every condition must pass. Deny unknown required values. No other grants apply.
+
+Hours in [requests.csv](requests.csv) are whole hours on the same fictional policy clock. No time-zone conversion or session-expiration rule is needed.
+
+## Try the requests
+
+For each row, write allow or deny and identify the deciding condition. Do not stop after checking role. A row denied on one condition does not mean its other conditions failed.
+
+Before opening the key, explain whether A and B differ because of authentication, authorization, or a changed identity.
+
+<details>
+<summary>Worked decisions</summary>
+
+| Request | Decision | Reason |
+|---|---|---|
+| A | Allow | Every condition passes; 09:00 is included |
+| B | Deny | 17:00 is excluded |
+| C | Allow | Every condition passes at 16:00 |
+| D | Deny | Unknown device status fails the supplied requirement |
+| E | Deny | Write is not an allowed action |
+| F | Deny | Requested rack differs from assigned rack |
+| G | Deny | Visitor is not operator |
+| H | Deny | 08:00 is before the allowed window |
+
+A and B demonstrate different authorization outcomes under a time condition. Both were authenticated; the records do not establish a changed identity.
+
+</details>
+
+## Change a fact
+
+Change C's requested rack to R2. Its earlier allowed request does not authorize this new resource. Re-evaluate and deny the new request.
+
+Now change the policy to allow write as well as read. E would pass, but the other denied records retain their separate failing conditions. A policy change must be evaluated across multiple cases.
+
+## Evidence limit
+
+The worksheet assumes the supplied attributes are trustworthy. A real implementation must establish where attributes come from and whether they are current. A user's unsupported claim that a device is managed is not equivalent to verified device status.
+
+The worksheet does not model active-session revocation, caching, inheritance, or competing policies. Do not infer their behavior from these answers.
+
+Record the condition you missed in your [learning notes](../../study/hands-on-notes.md). Partial exam connection: SY0-701 4.6.
