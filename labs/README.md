@@ -128,3 +128,7 @@ Follow the [combined session](../resources/recovery-session.md), then try [quest
 | [53. Recovery-site selection](53-recovery-site-selection/README.md) | Offline CSV and [four-round game](../resources/recovery-site-game.md) | Compare readiness, recovery duration, usable data age, and tested user capacity |
 
 [Concept explanation](../concepts/recovery-sites.md) · [Six questions](../practice-tests/recovery-sites-30.md) · [Three cards](../anki/recovery-sites.txt)
+
+## Security control failure paths
+
+[54. Failure-path exercise and CSV](54-failure-paths/README.md) compares an unfiltered bypass, a closed path, a filtering standby, and passive sensor loss. Use the [paper traffic game](../resources/failure-path-game.md), then [six questions](../practice-tests/failure-modes-31.md). Partial SY0-701 3.2.
