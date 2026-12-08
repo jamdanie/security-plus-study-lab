@@ -69,3 +69,7 @@ The applied tasks are original offline exercises, not replicas of CompTIA's perf
 ## Recovery sites 30
 
 [Six original questions](recovery-sites-30.md) cover hot, warm, and cold readiness, independent recovery constraints, inclusive boundaries, and the two recovery clocks. Try the [site-selection game](../resources/recovery-site-game.md) or [candidate exercise](../labs/53-recovery-site-selection/README.md) first. Every option has an explanation. This is a targeted drill, not a weighted mock exam.
+
+## Failure modes 31
+
+[Six original questions](failure-modes-31.md) cover fail-open, fail-closed, failover validation, and passive sensor loss. Try the [path exercise](../labs/54-failure-paths/README.md) or [paper game](../resources/failure-path-game.md) first. Answers explain every option; this is a focused drill, not a weighted mock exam.
