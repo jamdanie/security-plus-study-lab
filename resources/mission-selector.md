@@ -6,6 +6,7 @@ Pick one row, attempt the activity, and explain your decision before opening its
 
 | Your question | Start here | Review afterward |
 |---|---|---|
+| Does a successful login satisfy every access condition? | [Policy game](access-policy-game.md) and [request records](../labs/55-access-policy/README.md) | [Questions 32](../practice-tests/access-policy-32.md) |
 | Did filtering survive the fault or did only connectivity survive? | [Failure-path game](failure-path-game.md) and [records](../labs/54-failure-paths/README.md) | [Questions 31](../practice-tests/failure-modes-31.md) |
 | Does a hot-site label mean all recovery requirements pass? | [Site-selection game](recovery-site-game.md) and [candidate table](../labs/53-recovery-site-selection/README.md) | [Questions 30](../practice-tests/recovery-sites-30.md) |
 | Does this clue identify malware or only a symptom? | [Evidence reveal game](malware-evidence-game.md) and [case records](../labs/52-malware-evidence/README.md) | [Questions 29](../practice-tests/malware-evidence-29.md) |
