@@ -9,6 +9,7 @@ If a page of definitions isn't clicking, choose one concept and watch it happen.
 | Activity | Requirements | What to practice |
 |---|---|---|
 | [Failure-path traffic game](failure-path-game.md) | Paper tokens or a screen | Trace permitted and prohibited requests after a control fault |
+| [Access-policy engine game](access-policy-game.md) | Paper tokens or a screen | Evaluate role, device, rack, action, and time conditions |
 | [Recovery-site selection game](recovery-site-game.md) | Paper or a screen; solo or with a partner | Select candidates using time, data, and capacity constraints |
 | [Malware evidence reveal game](malware-evidence-game.md) | Paper or a screen; solo or with a partner | Revise a classification when a new clue arrives |
 | [Interactive rack power challenge](../tools/rack-power/README.md) | Download the repo and open the HTML in a browser with JavaScript | Compare normal demand and either feed failing |
