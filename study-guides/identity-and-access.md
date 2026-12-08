@@ -74,6 +74,12 @@ No. Remove or revise the unnecessary effective grant through the approved proces
 </details>
 
 
+## Evaluate a complete request
+
+Try the [eight-request policy worksheet](../labs/55-access-policy/README.md) and [five-gate paper game](../resources/access-policy-game.md). Each request combines a role, device status, rack assignment, action, and time. The exercise makes you evaluate every condition rather than treating a successful login as permission.
+
+[Short explanation](../concepts/access-policy-decisions.md) · [Six original questions](../practice-tests/access-policy-32.md)
+
 ## Sources
 
 - [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html): least privilege, access models, deny by default, and checking authorization on each request.
