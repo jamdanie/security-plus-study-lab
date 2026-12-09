@@ -4,6 +4,8 @@
 
 If a page of definitions isn't clicking, choose one concept and watch it happen. Start with a free option. Paid games are optional, and none of these resources is a complete Security+ course.
 
+For a short route matched to your time and weak topic, use [Start here](../study/start-here.md).
+
 ## Start inside this repo
 
 | Activity | Requirements | What to practice |
@@ -12,7 +14,7 @@ If a page of definitions isn't clicking, choose one concept and watch it happen.
 | [Access-policy engine game](access-policy-game.md) | Paper tokens or a screen | Evaluate role, device, rack, action, and time conditions |
 | [Recovery-site selection game](recovery-site-game.md) | Paper or a screen; solo or with a partner | Select candidates using time, data, and capacity constraints |
 | [Malware evidence reveal game](malware-evidence-game.md) | Paper or a screen; solo or with a partner | Revise a classification when a new clue arrives |
-| [Interactive rack power challenge](../tools/rack-power/README.md) | Download the repo and open the HTML in a browser with JavaScript | Compare normal demand and either feed failing |
+| [Interactive rack power challenge](../tools/rack-power/README.md) | Download the repo and open the HTML in a browser with JavaScript | Change capacity, compare independent failures, and read specific failure explanations |
 | [Paper power exercise](../labs/51-power-failure/README.md) | Supplied CSV or text | Trace capacity and complete service dependencies |
 
 These activities are free original study material. They use fictional conditions and do not need a paid game. The rack challenge is local HTML; GitHub's source preview does not run it. The reveal and site-selection games work directly from their linked case pages.
@@ -27,7 +29,7 @@ These activities are free original study material. They use fictional conditions
 | [PortSwigger Web Security Academy](https://portswigger.net/web-security/) | Free interactive labs; account and tool requirements vary by lab | Read one beginner topic, then attempt its provided lab | [Web attack distinctions](../concepts/web-attack-distinctions.md) |
 | [Data Center on Steam](https://store.steampowered.com/app/4170200/Data_Center/) | Paid game; check current price and system requirements | Observe cable paths and service dependencies | [Resilience exercise](../labs/19-visual-resilience/README.md) |
 
-Cost and access descriptions were checked November 18, 2026. Recheck provider pages before downloading or buying.
+Provider notes: the Data Center listing by Waseku was rechecked December 9, 2026; it describes equipment placement, Ethernet connections, and visible traffic. No playtest is claimed, and the repo's power model is its own fictional exercise. Other cost and access descriptions were checked November 18, 2026. Recheck provider pages before downloading or buying.
 
 ## More ways to see the result
 

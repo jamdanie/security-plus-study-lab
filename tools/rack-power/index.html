@@ -21,23 +21,23 @@
 <section>
 <h2>The rules</h2>
 <ul>
-  <li>Feeds A and B are independent in this fictional model. Each can supply up to 1,000 W, including exactly 1,000 W.</li>
+  <li>Feeds A and B are independent in this fictional model. Each has the selected usable capacity; demand exactly equal to that capacity passes.</li>
   <li>A device on both feeds splits its load equally while both work. After one fails, the surviving feed carries that device's full load.</li>
   <li>The service needs the database plus either Switch 1 AND Web 1, or Switch 2 AND Web 2. Crossed pairs do not work.</li>
   <li>A row fails if either feed exceeds capacity. This model does not simulate breaker trips, battery time, or network convergence.</li>
 </ul>
 <p>Think of two complete service branches sharing one database. Two web servers alone won't remove that dependency.</p>
 </section>
-<fieldset><legend>Power assignments</legend><div id="assignments"></div><button type="button" id="reset">Reset assignments</button></fieldset>
+<fieldset><legend>Power assignments</legend><label for="capacity">Usable capacity of each feed</label><select id="capacity"><option value="750">750 W: reduced capacity</option><option value="800">800 W: exact boundary</option><option value="1000" selected>1,000 W: standard</option><option value="1200">1,200 W: higher capacity</option></select><p>Predict how a changed limit affects the same assignments. Reset restores 1,000 W and all devices on A.</p><div id="assignments"></div><button type="button" id="reset">Reset assignments</button></fieldset>
 <noscript><p>JavaScript is required for this challenge. Use the paper exercise in the accompanying README instead.</p></noscript>
 <section aria-labelledby="result-title">
 <h2 id="result-title">Failure comparison</h2>
 <p id="summary" role="status" aria-live="polite"></p>
-<div class="scroll"><table><caption>Calculated feed demands and service result</caption><thead><tr><th scope="col">Scenario</th><th scope="col">A demand</th><th scope="col">B demand</th><th scope="col">Devices with a live feed</th><th scope="col">Result</th></tr></thead><tbody id="results"></tbody></table></div>
+<div class="scroll"><table><caption>Calculated feed demands and service result</caption><thead><tr><th scope="col">Scenario</th><th scope="col">A demand</th><th scope="col">B demand</th><th scope="col">Devices with a live feed</th><th scope="col">Result</th><th scope="col">Explanation</th></tr></thead><tbody id="results"></tbody></table></div>
 <p>A live connection does not prove capacity is adequate. Read the final result as well as the device list.</p>
 </section>
-<details><summary>Show a worked solution</summary><p>Assign Switch 1 and Web 1 to A, Switch 2 and Web 2 to B, and the database to both. Normal demand is 600 W per feed. After either failure, the surviving feed supplies its 400 W branch plus the full 400 W database: 800 W.</p><p>Connecting everything to both feeds gives 600 W per feed normally, but 1,200 W on a surviving feed. Normal operation alone misses that capacity problem.</p></details>
-<h2>Explain what you learned</h2>
+<details><summary>Show a worked solution at the standard 1,000 W limit</summary><p>Assign Switch 1 and Web 1 to A, Switch 2 and Web 2 to B, and the database to both. Normal demand is 600 W per feed. After either failure, the surviving feed supplies its 400 W branch plus the full 400 W database: 800 W.</p><p>Connecting everything to both feeds gives 600 W per feed normally, but 1,200 W on a surviving feed. Normal operation alone misses that capacity problem.</p></details>
+<h2>Replay with a changed requirement</h2><p>Keep the worked layout and choose 800 W: the surviving demand exactly meets capacity. Choose 750 W: normal operation still fits, but each failure exceeds capacity by 50 W. At 1,200 W, connecting all devices to both feeds passes this power model. Explain why none of these changes duplicates the database service.</p><h2>Explain what you learned</h2>
 <p>Which dependency remains even in the passing design? What would change if both feeds shared an upstream supply? Save your explanation in your own learning notes.</p>
 <p>This is an original simplified study challenge for partial SY0-701 3.4 practice. It does not model electrical installation, prove a real system is resilient, or predict an exam score. It runs locally with no accounts, network requests, or saved progress.</p>
 </body></html>

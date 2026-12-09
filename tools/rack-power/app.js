@@ -24,7 +24,12 @@
     const path1 = powered.sw1 && powered.web1;
     const path2 = powered.sw2 && powered.web2;
     const service = withinCapacity && powered.db && (path1 || path2);
-    return { load, powered, withinCapacity, path1, path2, service };
+    const reasons = [];
+    for (const feed of ['A', 'B']) if (load[feed] > capacity)
+      reasons.push('Feed ' + feed + ' needs ' + load[feed] + ' W, exceeding ' + capacity + ' W by ' + (load[feed] - capacity) + ' W.');
+    if (!powered.db) reasons.push('The shared database has no live feed.');
+    if (!path1 && !path2) reasons.push('Neither branch has both its switch and web server powered.');
+    return { load, powered, withinCapacity, path1, path2, service, reasons };
   }
   const api = { devices, initial, evaluate };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
@@ -45,26 +50,29 @@
   }
   function render() {
     const assignments = Object.fromEntries(devices.map(d => [d.id, document.getElementById(d.id).value]));
+    const capacity = Number(document.getElementById('capacity').value);
     const results = document.getElementById('results');
     results.replaceChildren();
     let allPass = true;
     for (const failure of ['none', 'A', 'B']) {
-      const result = evaluate(assignments, failure);
+      const result = evaluate(assignments, failure, capacity);
       allPass = allPass && result.service;
       const tr = document.createElement('tr');
       const values = [failure === 'none' ? 'Normal' : 'Feed ' + failure + ' fails',
         result.load.A + ' W', result.load.B + ' W',
         devices.filter(d => result.powered[d.id]).map(d => d.name).join(', ') || 'None',
-        result.service ? 'PASS: service available' : !result.withinCapacity ? 'FAIL: capacity exceeded' : 'FAIL: dependency missing'];
+        result.service ? 'PASS: service available' : !result.withinCapacity ? 'FAIL: capacity exceeded' : 'FAIL: dependency missing', result.reasons.join(' ') || 'A complete branch and database remain powered within both feed limits.'];
       for (const value of values) { const td = document.createElement('td'); td.textContent = value; tr.append(td); }
       results.append(tr);
     }
     document.getElementById('summary').textContent = allPass
       ? 'Challenge passed in this model. Explain why each failure leaves a complete path and database.'
-      : 'Keep going. Each row needs a complete web path, the database, and loads within 1,000 W per feed.';
+      : 'Keep going. Read each explanation: every row needs a complete branch, database, and demands within ' + capacity + ' W per feed.';
   }
   controls.addEventListener('change', render);
+  document.getElementById('capacity').addEventListener('change', render);
   document.getElementById('reset').addEventListener('click', () => {
+    document.getElementById('capacity').value = '1000';
     for (const d of devices) document.getElementById(d.id).value = initial[d.id];
     render();
   });

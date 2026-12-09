@@ -1,0 +1,34 @@
+# Pick one useful study session
+
+This repository's objective mappings are for **SY0-701**. CompTIA also publishes [SY0-801 objectives, version 2.0](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/efe4d00ab0b7980a594b83edf67db802/CompTIA_Security__SY0-801_Exam_Objectives__2.0_.pdf). Match your registered exam code before treating objective numbers or domain weights as your study plan. See the [version and alignment notes](exam-alignment.md).
+
+## Choose by time and format
+
+Times below are suggested session budgets, not measured completion times.
+
+| You have | Start with | Finish by explaining |
+|---|---|---|
+| 5 minutes, no software | [Failure-mode comparison](../concepts/failure-modes.md) | How a bypass differs from a filtering standby |
+| 10 minutes, paper | [Access-policy game](../resources/access-policy-game.md) | Which condition denies each request |
+| 15 minutes, visual browser activity | [Rack challenge setup](../tools/rack-power/README.md) | Why the same layout passes at 800 W and fails at 750 W |
+| 20 minutes, records and reasoning | [Recovery-site exercise](../labs/53-recovery-site-selection/README.md) | Why a fast site can still fail the data-age requirement |
+| 30 minutes, staged evidence | [Malware evidence game](../resources/malware-evidence-game.md) | Which new clue changes a classification |
+
+Every row has supplied fictional conditions. The rack challenge requires downloading local HTML and JavaScript; GitHub's source view does not execute it.
+
+## Choose by the distinction you keep missing
+
+| Search keywords | Read | Do | Review |
+|---|---|---|---|
+| capacity, redundancy, power, shared dependency | [Shared power](../concepts/shared-power.md) | [Interactive tool](../tools/rack-power/README.md) or [paper task](../labs/51-power-failure/README.md) | [Questions](../practice-tests/power-and-dependencies-28.md), [Anki](../anki/power-and-dependencies.txt) |
+| RTO, RPO, hot, warm, cold, recovery point | [Recovery sites](../concepts/recovery-sites.md) | [Candidate table](../labs/53-recovery-site-selection/README.md) | [Questions](../practice-tests/recovery-sites-30.md), [Anki](../anki/recovery-sites.txt) |
+| ABAC, authorization, attributes, read, write | [Access decisions](../concepts/access-policy-decisions.md) | [Request records](../labs/55-access-policy/README.md) | [Questions](../practice-tests/access-policy-32.md) |
+| worm, virus, Trojan, ransomware, rootkit, logic bomb | [Malware behaviors](../concepts/malware-behaviors.md) | [Staged cases](../labs/52-malware-evidence/README.md) | [Questions](../practice-tests/malware-evidence-29.md), [Anki](../anki/malware-evidence.txt) |
+
+ABAC means attribute-based access control. RTO means recovery time objective; RPO means recovery point objective. Use the [domain contents](contents.md) for other topics and the [Anki directory](../anki/README.md) for import instructions.
+
+## Make the next visit useful
+
+Write your prediction before checking the answer. Mark a correct guess for review too. Record the deciding condition and change one input before repeating the task. Use the [learning-note format](hands-on-notes.md) to save your own result without claiming an unperformed lab.
+
+These short activities and their scores do not establish exam readiness or complete objective coverage.

@@ -2,6 +2,8 @@
 
 I'm building this project while studying for CompTIA Security+. It connects explanations, original practice questions, Anki cards, and exercises so I can understand the concepts and help others work through them.
 
+**[Start here: choose by time, format, or weak topic](study/start-here.md)**
+
 ## Table of contents
 
 **[Open the full clickable table of contents](study/contents.md)** to choose a domain, topic, explanation, exercise, questions, or available Anki cards.
@@ -37,7 +39,7 @@ The [study index](study/README.md) now brings all twenty main guides and thirty-
 
 ## Visual and gamified learning
 
-Start with the free [interactive rack power challenge](tools/rack-power/README.md). Assign equipment to power feeds, compare independent failure cases, and explain why the service survives or stops. Download the files and open the HTML locally; GitHub's source preview does not run it.
+Start with the free [interactive rack power challenge](tools/rack-power/README.md). Assign equipment to power feeds, change usable capacity, and read the explanation of overloads or missing dependencies. Download the files and open the HTML locally; GitHub's source preview does not run it.
 
 | What you want to try | Open |
 |---|---|
@@ -61,7 +63,7 @@ Try [PowerShell file hashing](labs/01-file-hashing/README.md), the [Python hash 
 
 ## Status and scope
 
-The objective reference is SY0-701 version 5.0; confirm your exam registration uses that code. Coverage is partial. The existing short question sets are not full weighted mock exams, and their scores do not establish readiness.
+The existing objective reference is SY0-701 version 5.0. CompTIA also publishes SY0-801 objectives; see the [version comparison](study/exam-alignment.md#exam-version-check) and match your registration before using these mappings. Coverage is partial. The existing short question sets are not full weighted mock exams, and their scores do not establish readiness.
 
 Exercises remain ready to try unless a learner records actual results. A performance-style task here is an original offline exercise, not a reproduction of CompTIA's interface. The rack power challenge runs locally. A hosted website, hosted services, and an automated GitHub workflow are not implemented.
 

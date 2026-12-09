@@ -4,6 +4,22 @@ Mapping reference: CompTIA Security+ SY0-701 objectives, version 5.0. Confirm th
 
 [Official objectives PDF](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf). The percentages below are CompTIA's domain weights. Connections, coverage judgments, time allocations, and practice tasks below are this project's study design, not CompTIA endorsements.
 
+## Exam version check
+
+Checked December 9, 2026: CompTIA publishes [SY0-801 V8 objectives, version 2.0](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/efe4d00ab0b7980a594b83edf67db802/CompTIA_Security__SY0-801_Exam_Objectives__2.0_.pdf), in addition to the SY0-701 reference linked above. This repo's existing topic IDs and question mappings remain SY0-701; they have not been validated as an SY0-801 coverage map.
+
+| Domain number | SY0-701 weight | SY0-801 weight |
+|---|---|---|
+| 1 | 12% | 16% |
+| 2 | 22% | 24% |
+| 3 | 18% | 19% |
+| 4 | 28% | 27% |
+| 5 | 20% | 14% |
+
+Version numbers, objective IDs, topic scope, and weights must be checked together. The new document is not evidence that every old mapping transfers unchanged. Exam availability and retirement dates were not established in this check; consult CompTIA and your registration for scheduling.
+
+Use [Start here](start-here.md) for short learning routes. The rack tool's capacity replay remains partial **SY0-701 3.4** practice in resilience and capacity; it is not a newly verified SY0-801 objective mapping.
+
 ## Domain weights
 
 | Domain | Examination weight | Example allocation across 10 study hours |
