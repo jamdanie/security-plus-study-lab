@@ -26,6 +26,18 @@ Choose a targeted set for a weak topic or start with Mixed 1. Read each set's sc
 | [Rack readiness 20](rack-readiness-20.md) | 6 questions | Baselines, effective patches, and alert tradeoffs | Hidden section in the set |
 | [Layers and exceptions 21](layers-and-exceptions-21.md) | 6 questions | Control boundaries and expiring decisions | Hidden section in the set |
 
+| [Recovery and handoff 22](recovery-and-handoff-22.md) | 4 questions | Dependencies, schedule, and evidence limits | Hidden section in the set |
+| [Maintenance and offboarding 23](maintenance-and-offboarding-23.md) | 4 questions | Priority evidence and remaining access | Hidden section in the set |
+| [Evidence and automation 24](evidence-and-automation-24.md) | 4 questions | Scope, period, automation checks, and partial results | Hidden section in the set |
+| [Risk and privacy 25](risk-and-privacy-25.md) | 4 questions | Risk responses and purpose-limited report fields | Hidden section in the set |
+| [Retention and exit 26](retention-and-exit-26.md) | 4 questions | Holds, disposition eligibility, export validation, and access | Hidden section in the set |
+| [Certificates and secrets 27](certificates-and-secrets-27.md) | 4 questions | Validity dates and credential-handling decisions | Hidden section in the set |
+| [Power and dependencies 28](power-and-dependencies-28.md) | 6 questions | Failure demand, service paths, shared supply, and UPS purpose | Hidden section in the set |
+| [Malware evidence 29](malware-evidence-29.md) | 6 questions | Replication, host infection, hidden functions, triggers, and evidence limits | Hidden section in the set |
+| [Recovery sites 30](recovery-sites-30.md) | 6 questions | Hot, warm, cold, recovery clocks, and constraint checks | Hidden section in the set |
+| [Failure modes 31](failure-modes-31.md) | 6 questions | Bypass, closed paths, filtering standby, and passive sensor loss | Hidden section in the set |
+| [Access policy 32](access-policy-32.md) | 6 questions | Complete requests, unknown attributes, time boundaries, and enforcement | Hidden section in the set |
+
 ## Use the result
 
 Give correct guesses the same review attention as errors. Write the requirement you missed and explain why the closest alternative fails. A higher score on the same repeated set can reflect answer memory, so try a changed scenario after review.

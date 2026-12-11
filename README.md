@@ -73,6 +73,10 @@ I'm using Mark Ciampa's *CompTIA Security+ Guide to Network Security Fundamental
 
 The textbook PDF and copied textbook review questions aren't included. Public practice questions are original supporting material. This project is independent and isn't affiliated with or endorsed by CompTIA or Cengage.
 
+## Keeping the guide usable
+
+The [practice directory](practice-tests/README.md) lists all 32 sets in its main table. Contributors can run the [content and tool checks](study/maintaining-content.md) before sharing a change. Automated checks cover public Anki structure and the local rack model; technical explanations and real browser behavior still need review.
+
 ## Corrections and contributions
 
 If an explanation is wrong or a step doesn't work, open an issue with the page, command, and what happened. Remove personal information from screenshots and error messages before posting. Contributions should use original material or material you have permission to share.

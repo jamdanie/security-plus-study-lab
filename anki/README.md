@@ -40,3 +40,9 @@ These cards are separate from private textbook review decks. Please contribute o
 ## Existing decks and navigation
 
 [Using an existing deck](using-your-existing-decks.md) · [Personal deck review](deck-review.md) · [Full contents](../study/contents.md)
+
+## Check before contributing
+
+Run `python scripts/check_study_content.py` from the repository root. It checks all public text sets for three nonempty tab-separated fields per note, three notes per file, duplicate fronts within a file, and complete card-file links in this directory.
+
+This is an import-structure check. It does not verify technical correctness, rendering inside Anki, or the quality of each explanation. Preview the import and review the answers too. [Maintainer checks](../study/maintaining-content.md)
