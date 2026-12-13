@@ -9,6 +9,7 @@ From the repository root:
 ```sh
 python scripts/check_study_content.py
 python -m unittest discover -s tests -p test_check_study_content.py
+python -m unittest discover -s tests -p test_access_policy.py
 node tests/test_rack_power.cjs
 node tests/test_rack_power_ui.cjs
 ```
@@ -18,6 +19,7 @@ On a system where the Python command is `python3`, substitute that name. A missi
 | Check | What it establishes | What it does not establish |
 |---|---|---|
 | Public Anki structure | Three nonempty fields per note, three notes per file, distinct fronts within each file, complete index links | Correct facts, useful distractors, or successful Anki rendering |
+| Access-policy tests | Supplied decisions, time boundaries, attribute failures, CSV validation, and missed-ID feedback | Real device trust or enterprise authorization |
 | Checker fixture tests | The checker rejects representative malformed files and index errors | Every possible malformed input |
 | Rack calculation checks | Expected modeled load, dependency, boundary, and input behavior | Real electrical or service resilience |
 | Rack DOM harness | Control events update feedback and reset modeled state | Real browser layout, keyboard behavior, or visual accessibility |

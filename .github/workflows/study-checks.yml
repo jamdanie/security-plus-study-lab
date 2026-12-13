@@ -17,5 +17,6 @@ jobs:
           node-version: '24'
       - run: python scripts/check_study_content.py
       - run: python -m unittest discover -s tests -p test_check_study_content.py
+      - run: python -m unittest discover -s tests -p test_access_policy.py
       - run: node tests/test_rack_power.cjs
       - run: node tests/test_rack_power_ui.cjs

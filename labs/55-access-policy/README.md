@@ -4,6 +4,10 @@ Status: ready to try. This offline exercise uses eight fictional records. No rea
 
 [Policy explanation](../../concepts/access-policy-decisions.md) · [Paper game](../../resources/access-policy-game.md) · [Questions 32](../../practice-tests/access-policy-32.md)
 
+## Run it with feedback
+
+Use the [offline Python tool](../../tools/access-policy/README.md) to evaluate this same CSV or predict each decision in quiz mode. It explains every failed condition and reports missed request IDs. No account or administrator access is needed. The paper task below remains available without software.
+
 ## Supplied policy
 
 All requests have already authenticated. Allow only when role is operator, device is managed, assigned rack equals requested rack, action is read, and the policy-clock hour is at least 9 but less than 17. Every condition must pass. Deny unknown required values. No other grants apply.

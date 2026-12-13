@@ -45,6 +45,7 @@ Start with the free [interactive rack power challenge](tools/rack-power/README.m
 |---|---|
 | Choose a recovery site as requirements change | [Site-selection game](resources/recovery-site-game.md), [five candidates](labs/53-recovery-site-selection/README.md), [six questions](practice-tests/recovery-sites-30.md) |
 | Trace traffic after a security control fails | [Failure-path paper game](resources/failure-path-game.md), [six questions](practice-tests/failure-modes-31.md) |
+| Get feedback on access-policy decisions | [Offline Python quiz](tools/access-policy/README.md): predict requests, read reasons, review missed IDs |
 | Act as an access-policy engine | [Five-gate paper game](resources/access-policy-game.md), [eight requests](labs/55-access-policy/README.md), [six questions](practice-tests/access-policy-32.md) |
 | A malware clue game, solo or with a partner | [Evidence reveal game](resources/malware-evidence-game.md), [six questions](practice-tests/malware-evidence-29.md) |
 | Power dependencies without software | [Paper exercise and CSV](labs/51-power-failure/README.md) |

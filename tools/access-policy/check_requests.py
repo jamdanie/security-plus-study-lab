@@ -1,0 +1,88 @@
+"""Offline evaluator for the repository's fictional rack-record policy."""
+import argparse
+import csv
+from pathlib import Path
+import sys
+
+FIELDS = ["request_id", "role", "device", "assigned_rack", "requested_rack", "action", "policy_hour"]
+
+
+def evaluate(request):
+    reasons = []
+    if request.get("role") != "operator":
+        reasons.append("role must be operator")
+    if request.get("device") != "managed":
+        reasons.append("device status must be managed; unknown is not sufficient")
+    if not request.get("assigned_rack") or request.get("assigned_rack") != request.get("requested_rack"):
+        reasons.append("requested rack must match a nonempty assigned rack")
+    if request.get("action") != "read":
+        reasons.append("action must be read")
+    try:
+        hour = int(str(request.get("policy_hour", "")))
+        valid_hour = 0 <= hour <= 23
+    except ValueError:
+        hour, valid_hour = -1, False
+    if not valid_hour:
+        reasons.append("policy hour must be a whole hour from 0 through 23")
+    elif not 9 <= hour < 17:
+        reasons.append("time must be at least 09:00 and before 17:00")
+    return not reasons, reasons
+
+
+def load_requests(path):
+    with path.open(encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream)
+        if reader.fieldnames != FIELDS:
+            raise ValueError("CSV header must be: " + ",".join(FIELDS))
+        rows, ids = [], set()
+        for row in reader:
+            if None in row or any(value is None or not value.strip() for value in row.values()):
+                raise ValueError("Each CSV row must contain seven nonempty values; use unknown for unknown attributes")
+            row = {key: value.strip() for key, value in row.items()}
+            if row["request_id"] in ids:
+                raise ValueError("Duplicate request ID: " + row["request_id"])
+            ids.add(row["request_id"])
+            rows.append(row)
+        if not rows:
+            raise ValueError("CSV has no requests")
+        return rows
+
+
+def run(rows, quiz=False, ask=input, emit=print):
+    missed = []
+    for row in rows:
+        allowed, reasons = evaluate(row)
+        answer = "allow" if allowed else "deny"
+        if quiz:
+            emit("Request " + row["request_id"] + ": " + ", ".join(key + "=" + row[key] for key in FIELDS[1:]))
+            prediction = ask("Your decision (allow/deny): ").strip().lower()
+            while prediction not in ("allow", "deny"):
+                prediction = ask("Enter allow or deny: ").strip().lower()
+            if prediction != answer:
+                missed.append(row["request_id"])
+        emit(row["request_id"] + ": " + answer.upper() + " — " + ("; ".join(reasons) if reasons else "all five policy conditions pass"))
+    if quiz:
+        emit("First-attempt score: " + str(len(rows) - len(missed)) + "/" + str(len(rows)))
+        emit("Review request IDs: " + (", ".join(missed) or "none"))
+        emit("This score describes these fictional cases, not exam readiness.")
+    return missed
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parents[2] / "labs/55-access-policy/requests.csv")
+    parser.add_argument("--quiz", action="store_true", help="predict each decision before seeing feedback")
+    args = parser.parse_args(argv)
+    try:
+        run(load_requests(args.data), args.quiz)
+    except (OSError, ValueError) as error:
+        print("Input error: " + str(error), file=sys.stderr)
+        return 2
+    except (EOFError, KeyboardInterrupt):
+        print("\nSession stopped; no progress was saved.", file=sys.stderr)
+        return 130
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

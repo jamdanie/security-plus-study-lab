@@ -1,0 +1,41 @@
+# Access-policy feedback tool
+
+Run the existing [eight-request worksheet](../../labs/55-access-policy/README.md) as a small offline Python exercise. It uses fictional records and makes no network calls or account changes.
+
+## Setup and first run
+
+Download and extract the repository, then open a terminal in its root folder. Use Python 3. No additional packages are required.
+
+```sh
+python tools/access-policy/check_requests.py
+python tools/access-policy/check_requests.py --quiz
+```
+
+Use `python3` if that is your system's Python command. The first command prints each decision and its reasons. Quiz mode shows a request, accepts your prediction, and then explains the decision. It reports missed request IDs and a first-attempt score. It does not save progress or predict an exam result.
+
+The unchanged supplied data allows **A and C**. The other requests fail different conditions. All identities are assumed authenticated; the exercise evaluates authorization only.
+
+## Change one fact
+
+Copy `labs/55-access-policy/requests.csv` to your own working file. Change C's requested rack to R2 and predict its new decision.
+
+```sh
+python tools/access-policy/check_requests.py --data my-requests.csv --quiz
+```
+
+C should now be denied for the rack mismatch. Restore the original value in your working copy and change only its action to write; it should be denied for the action. Multiple failing conditions produce multiple reasons.
+
+The policy requires operator role, managed device, matching nonempty rack assignment, read action, and a whole policy-clock hour from 9 through 16. Unknown attributes are denied. This is a fixed author-created policy, not an implementation of an enterprise identity service.
+
+## Troubleshooting and cleanup
+
+- A missing Python command means the runtime is unavailable; use the paper worksheet if you cannot install it.
+- A file-not-found error means the path or extracted directory is wrong. Run from the repository root or provide the correct data path.
+- A CSV header error means the seven columns must match the supplied file, including order.
+- Use unknown rather than leaving a required CSV field blank. The loader rejects malformed records; the evaluator denies unknown required values.
+- Press Ctrl+C to end a quiz. No learner progress is saved.
+- Delete your temporary working CSV when finished. No accounts, permissions, or services need restoring.
+
+The program trusts the supplied attributes as exercise facts. It does not validate device enrollment, revoke sessions, model competing policies, or prove a real service enforces access.
+
+Partial exam connection: existing **SY0-701 4.6** study. This mapping is not a claim of SY0-801 objective coverage. [Concept and sources](../../concepts/access-policy-decisions.md) · [Six original review questions](../../practice-tests/access-policy-32.md) · [Paper game](../../resources/access-policy-game.md)

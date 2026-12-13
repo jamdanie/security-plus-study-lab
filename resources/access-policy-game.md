@@ -4,6 +4,10 @@ Use request cards to practice authorization decisions. Play solo or with a partn
 
 [Eight requests and answer key](../labs/55-access-policy/README.md) · [CSV](../labs/55-access-policy/requests.csv) · [Concept explanation](../concepts/access-policy-decisions.md)
 
+## Play in a terminal
+
+The [offline feedback tool](../tools/access-policy/README.md) uses these same requests. Quiz mode accepts your prediction before showing reasons and a review list. Change a copy of the CSV to replay with a different rack or action. The tool does not save progress.
+
 ## Build the board
 
 Draw five gates: role, device, rack, action, and time. Put the required condition under each gate using the worksheet policy. Make one token for each request A through H.

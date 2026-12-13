@@ -1,0 +1,61 @@
+import importlib.util
+from pathlib import Path
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("policy", ROOT / "tools/access-policy/check_requests.py")
+policy = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(policy)
+
+
+class PolicyTests(unittest.TestCase):
+    def setUp(self):
+        self.base = dict(request_id="A", role="operator", device="managed", assigned_rack="R1", requested_rack="R1", action="read", policy_hour="9")
+
+    def test_supplied_answer_key(self):
+        rows = policy.load_requests(ROOT / "labs/55-access-policy/requests.csv")
+        self.assertEqual([r["request_id"] for r in rows if policy.evaluate(r)[0]], ["A", "C"])
+
+    def test_time_boundaries(self):
+        for hour, expected in [("8", False), ("9", True), ("16", True), ("17", False)]:
+            self.assertEqual(policy.evaluate(dict(self.base, policy_hour=hour))[0], expected)
+
+    def test_invalid_hours_fail_closed(self):
+        for hour in ["", "nine", "9.5", "-1", "24", "NaN"]:
+            allowed, reasons = policy.evaluate(dict(self.base, policy_hour=hour))
+            self.assertFalse(allowed)
+            self.assertTrue(any("whole hour" in reason for reason in reasons))
+
+    def test_each_attribute_can_deny(self):
+        for change in [dict(role="visitor"), dict(device="unknown"), dict(requested_rack="R2"), dict(action="write")]:
+            self.assertFalse(policy.evaluate(dict(self.base, **change))[0])
+
+    def test_missing_attributes_deny(self):
+        self.assertFalse(policy.evaluate({})[0])
+
+    def test_feedback_lists_all_failures(self):
+        _, reasons = policy.evaluate(dict(self.base, role="visitor", device="unknown", action="write"))
+        self.assertEqual(len(reasons), 3)
+
+    def test_quiz_tracks_missed_ids(self):
+        answers = iter(["invalid", "deny"])
+        output = []
+        missed = policy.run([self.base], quiz=True, ask=lambda _: next(answers), emit=output.append)
+        self.assertEqual(missed, ["A"])
+        self.assertTrue(any("0/1" in line for line in output))
+        self.assertTrue(any("all five" in line for line in output))
+
+    def test_reject_malformed_csv(self):
+        header = ",".join(policy.FIELDS) + "\n"
+        row = "A,operator,managed,R1,R1,read,9\n"
+        for content in ["wrong,header\n", header, header + row + row, header + "A,operator\n"]:
+            with tempfile.TemporaryDirectory() as directory:
+                path = Path(directory) / "cases.csv"
+                path.write_text(content, encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    policy.load_requests(path)
+
+
+if __name__ == "__main__":
+    unittest.main()

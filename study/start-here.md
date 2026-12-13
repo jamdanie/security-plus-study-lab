@@ -9,6 +9,7 @@ Times below are suggested session budgets, not measured completion times.
 | You have | Start with | Finish by explaining |
 |---|---|---|
 | 5 minutes, no software | [Failure-mode comparison](../concepts/failure-modes.md) | How a bypass differs from a filtering standby |
+| 15 minutes, terminal feedback | [Access-policy quiz](../tools/access-policy/README.md) | Which input caused each denial, then change one input and replay |
 | 10 minutes, paper | [Access-policy game](../resources/access-policy-game.md) | Which condition denies each request |
 | 15 minutes, visual browser activity | [Rack challenge setup](../tools/rack-power/README.md) | Why the same layout passes at 800 W and fails at 750 W |
 | 20 minutes, records and reasoning | [Recovery-site exercise](../labs/53-recovery-site-selection/README.md) | Why a fast site can still fail the data-age requirement |

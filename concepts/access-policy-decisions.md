@@ -45,6 +45,8 @@ No. The fictional policy explicitly denies unknown required attributes. Investig
 
 </details>
 
+Use the [Python feedback tool](../tools/access-policy/README.md) to see every failed condition for the supplied requests. It is an offline model, not a live authorization service.
+
 Try the [request worksheet](../labs/55-access-policy/README.md), [paper policy game](../resources/access-policy-game.md), and [six questions](../practice-tests/access-policy-32.md). These support partial SY0-701 4.6 practice. Domain 4 has a 28% blueprint weight; that is not the weight of access-policy questions alone.
 
 Sources: [NIST SP 800-162, ABAC definition](https://csrc.nist.gov/pubs/sp/800/162/upd2/final), [OWASP Authorization Cheat Sheet, deny by default and check every request](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html), and [official SY0-701 objectives, version 5.0](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf). All request records are original and fictional.
