@@ -51,3 +51,31 @@ The worksheet assumes the supplied attributes are trustworthy. A real implementa
 The worksheet does not model active-session revocation, caching, inheritance, or competing policies. Do not infer their behavior from these answers.
 
 Record the condition you missed in your [learning notes](../../study/hands-on-notes.md). Partial exam connection: SY0-701 4.6.
+
+## Practice changed scenarios
+
+The [changed-request CSV](changed-requests.csv) adds six pairs of fictional requests. Each pair changes one attribute. The policy stays the same: operator, managed device, matching rack, read action, and hour at least 9 but less than 17.
+
+Before opening the key, decide both outcomes and name the changed attribute. Then explain why the other conditions still pass.
+
+```sh
+python tools/access-policy/check_requests.py --data labs/55-access-policy/changed-requests.csv --quiz --shuffle --seed 42
+```
+
+<details>
+<summary>Changed-scenario key</summary>
+
+| Pair | First request | Second request | Deciding change |
+|---|---|---|---|
+| J | J1 allows | J2 denies | Read becomes write |
+| K | K1 allows | K2 denies | Requested rack changes from assigned R2 to R3 |
+| L | L1 allows | L2 denies | Managed device becomes unknown |
+| M | M1 allows | M2 denies | 09:00 becomes 08:00 |
+| N | N1 allows | N2 denies | 16:00 becomes 17:00 |
+| P | P1 allows | P2 denies | Operator becomes visitor |
+
+K1 demonstrates that the policy is not hardcoded to R1: an operator assigned R2 may read R2 when all other conditions pass.
+
+</details>
+
+For targeted review, select a pair with `--ids K1,K2`. Keep the pair together first, then shuffle all 12 cases. Scores apply only to these supplied cases. The original eight-request CSV remains unchanged.

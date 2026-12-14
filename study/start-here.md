@@ -33,3 +33,7 @@ ABAC means attribute-based access control. RTO means recovery time objective; RP
 Write your prediction before checking the answer. Mark a correct guess for review too. Record the deciding condition and change one input before repeating the task. Use the [learning-note format](hands-on-notes.md) to save your own result without claiming an unperformed lab.
 
 These short activities and their scores do not establish exam readiness or complete objective coverage.
+
+## Replay after the first access-policy quiz
+
+Use the [changed-scenario worksheet](../labs/55-access-policy/README.md#practice-changed-scenarios) to compare six request pairs. Each pair flips one condition. Predict both outcomes, then run the [Python tool](../tools/access-policy/README.md) with its changed CSV and shuffled order. Use request-ID selection to revisit a pair you missed. This is additional partial SY0-701 4.6 practice, not a new exam-version mapping.

@@ -1,0 +1,13 @@
+request_id,role,device,assigned_rack,requested_rack,action,policy_hour
+J1,operator,managed,R1,R1,read,10
+J2,operator,managed,R1,R1,write,10
+K1,operator,managed,R2,R2,read,10
+K2,operator,managed,R2,R3,read,10
+L1,operator,managed,R1,R1,read,10
+L2,operator,unknown,R1,R1,read,10
+M1,operator,managed,R1,R1,read,9
+M2,operator,managed,R1,R1,read,8
+N1,operator,managed,R1,R1,read,16
+N2,operator,managed,R1,R1,read,17
+P1,operator,managed,R1,R1,read,10
+P2,visitor,managed,R1,R1,read,10

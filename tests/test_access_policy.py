@@ -118,6 +118,22 @@ class PolicyTests(unittest.TestCase):
             policy.main(["--seed", "42"])
         self.assertEqual(result.exception.code, 2)
 
+    def test_changed_scenario_answer_key(self):
+        rows = policy.load_requests(ROOT / "labs/55-access-policy/changed-requests.csv")
+        self.assertEqual(len(rows), 12)
+        self.assertEqual([r["request_id"] for r in rows if policy.evaluate(r)[0]], ["J1", "K1", "L1", "M1", "N1", "P1"])
+
+    def test_changed_pairs_flip_exactly_one_condition(self):
+        rows = policy.load_requests(ROOT / "labs/55-access-policy/changed-requests.csv")
+        for index in range(0, len(rows), 2):
+            before, after = rows[index:index + 2]
+            changes = [key for key in policy.FIELDS[1:] if before[key] != after[key]]
+            self.assertEqual(len(changes), 1)
+            self.assertTrue(policy.evaluate(before)[0])
+            allowed, reasons = policy.evaluate(after)
+            self.assertFalse(allowed)
+            self.assertEqual(len(reasons), 1)
+
     def test_reject_malformed_csv(self):
         header = ",".join(policy.FIELDS) + "\n"
         row = "A,operator,managed,R1,R1,read,9\n"

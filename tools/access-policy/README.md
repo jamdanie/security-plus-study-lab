@@ -47,6 +47,10 @@ Selection happens first; shuffling changes the order of the selected requests wi
 
 `--seed` requires `--shuffle`. Retry still contains only first-attempt misses. Shuffling reduces reliance on case order but does not create new questions or establish exam readiness.
 
+## Try fresh paired scenarios
+
+Use the [12 changed requests and worked pair key](../../labs/55-access-policy/README.md#practice-changed-scenarios) after the original set. Each pair changes one condition while retaining the same policy. This gives you new inputs without requiring a new account or live system.
+
 ## Change one fact
 
 Copy `labs/55-access-policy/requests.csv` to your own working file. Change C's requested rack to R2 and predict its new decision.
