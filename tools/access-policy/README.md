@@ -15,6 +15,16 @@ Use `python3` if that is your system's Python command. The first command prints 
 
 The unchanged supplied data allows **A and C**. The other requests fail different conditions. All identities are assumed authenticated; the exercise evaluates authorization only.
 
+## Practice selected requests
+
+Use the missed IDs printed by a quiz to choose a smaller drill:
+
+```sh
+python tools/access-policy/check_requests.py --quiz --ids D,F,H
+```
+
+IDs are case-sensitive, must exist in the loaded CSV, and must not repeat. The tool follows your requested order and scores only the selected requests. For another CSV, combine `--data my-requests.csv` with `--ids`. Unknown, blank, or duplicate IDs produce an input error instead of silently changing the drill.
+
 ## Change one fact
 
 Copy `labs/55-access-policy/requests.csv` to your own working file. Change C's requested rack to R2 and predict its new decision.

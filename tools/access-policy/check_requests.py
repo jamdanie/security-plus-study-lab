@@ -48,6 +48,19 @@ def load_requests(path):
         return rows
 
 
+def select_requests(rows, selection=None):
+    if selection is None:
+        return rows
+    ids = [item.strip() for item in selection.split(",")]
+    if any(not item for item in ids) or len(ids) != len(set(ids)):
+        raise ValueError("Request IDs must be nonempty and unique")
+    by_id = {row["request_id"]: row for row in rows}
+    unknown = [item for item in ids if item not in by_id]
+    if unknown:
+        raise ValueError("Unknown request IDs: " + ", ".join(unknown))
+    return [by_id[item] for item in ids]
+
+
 def run(rows, quiz=False, ask=input, emit=print):
     missed = []
     for row in rows:
@@ -72,9 +85,10 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parents[2] / "labs/55-access-policy/requests.csv")
     parser.add_argument("--quiz", action="store_true", help="predict each decision before seeing feedback")
+    parser.add_argument("--ids", help="comma-separated request IDs in the desired practice order")
     args = parser.parse_args(argv)
     try:
-        run(load_requests(args.data), args.quiz)
+        run(select_requests(load_requests(args.data), args.ids), args.quiz)
     except (OSError, ValueError) as error:
         print("Input error: " + str(error), file=sys.stderr)
         return 2

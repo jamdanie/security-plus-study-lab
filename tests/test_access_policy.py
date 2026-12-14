@@ -46,6 +46,22 @@ class PolicyTests(unittest.TestCase):
         self.assertTrue(any("0/1" in line for line in output))
         self.assertTrue(any("all five" in line for line in output))
 
+    def test_targeted_selection_preserves_requested_order(self):
+        rows = [self.base, dict(self.base, request_id="B")]
+        self.assertEqual([row["request_id"] for row in policy.select_requests(rows, "B, A")], ["B", "A"])
+        self.assertEqual(policy.select_requests(rows), rows)
+
+    def test_targeted_selection_rejects_bad_ids(self):
+        for ids in ["", "A,A", "A,", "Z", "a"]:
+            with self.assertRaises(ValueError):
+                policy.select_requests([self.base], ids)
+
+    def test_selected_quiz_has_selected_denominator(self):
+        output = []
+        rows = policy.select_requests([self.base, dict(self.base, request_id="B")], "A")
+        policy.run(rows, quiz=True, ask=lambda _: "allow", emit=output.append)
+        self.assertTrue(any("1/1" in line for line in output))
+
     def test_reject_malformed_csv(self):
         header = ",".join(policy.FIELDS) + "\n"
         row = "A,operator,managed,R1,R1,read,9\n"
