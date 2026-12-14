@@ -25,6 +25,17 @@ python tools/access-policy/check_requests.py --quiz --ids D,F,H
 
 IDs are case-sensitive, must exist in the loaded CSV, and must not repeat. The tool follows your requested order and scores only the selected requests. For another CSV, combine `--data my-requests.csv` with `--ids`. Unknown, blank, or duplicate IDs produce an input error instead of silently changing the drill.
 
+## Retry misses in the same session
+
+```sh
+python tools/access-policy/check_requests.py --quiz --retry-missed
+python tools/access-policy/check_requests.py --quiz --ids A,D,F --retry-missed
+```
+
+After the first round, the tool repeats only missed requests once. The original score stays unchanged; the retry has its own denominator and score. A perfect first round skips the retry. If you still miss a request, its ID remains in the retry review list.
+
+The retry repeats the same cases after showing explanations, so a better score may reflect answer memory. Change one fact in a working CSV afterward and explain the new result. Neither score predicts exam readiness, and no progress is saved.
+
 ## Change one fact
 
 Copy `labs/55-access-policy/requests.csv` to your own working file. Change C's requested rack to R2 and predict its new decision.

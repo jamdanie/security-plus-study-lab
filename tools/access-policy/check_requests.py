@@ -61,7 +61,7 @@ def select_requests(rows, selection=None):
     return [by_id[item] for item in ids]
 
 
-def run(rows, quiz=False, ask=input, emit=print):
+def run(rows, quiz=False, ask=input, emit=print, label="First-attempt"):
     missed = []
     for row in rows:
         allowed, reasons = evaluate(row)
@@ -75,10 +75,21 @@ def run(rows, quiz=False, ask=input, emit=print):
                 missed.append(row["request_id"])
         emit(row["request_id"] + ": " + answer.upper() + " — " + ("; ".join(reasons) if reasons else "all five policy conditions pass"))
     if quiz:
-        emit("First-attempt score: " + str(len(rows) - len(missed)) + "/" + str(len(rows)))
+        emit(label + " score: " + str(len(rows) - len(missed)) + "/" + str(len(rows)))
         emit("Review request IDs: " + (", ".join(missed) or "none"))
         emit("This score describes these fictional cases, not exam readiness.")
     return missed
+
+
+def run_session(rows, quiz=False, retry=False, ask=input, emit=print):
+    missed = run(rows, quiz=quiz, ask=ask, emit=emit)
+    if retry:
+        if missed:
+            emit("Retry round: review the explanations, then predict the missed requests again.")
+            retry_rows = [row for row in rows if row["request_id"] in missed]
+            return missed, run(retry_rows, quiz=True, ask=ask, emit=emit, label="Retry")
+        emit("No retry needed: no first-attempt misses.")
+    return missed, []
 
 
 def main(argv=None):
@@ -86,9 +97,12 @@ def main(argv=None):
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parents[2] / "labs/55-access-policy/requests.csv")
     parser.add_argument("--quiz", action="store_true", help="predict each decision before seeing feedback")
     parser.add_argument("--ids", help="comma-separated request IDs in the desired practice order")
+    parser.add_argument("--retry-missed", action="store_true", help="retry first-attempt misses once; requires --quiz")
     args = parser.parse_args(argv)
+    if args.retry_missed and not args.quiz:
+        parser.error("--retry-missed requires --quiz")
     try:
-        run(select_requests(load_requests(args.data), args.ids), args.quiz)
+        run_session(select_requests(load_requests(args.data), args.ids), quiz=args.quiz, retry=args.retry_missed)
     except (OSError, ValueError) as error:
         print("Input error: " + str(error), file=sys.stderr)
         return 2

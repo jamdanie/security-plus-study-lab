@@ -62,6 +62,36 @@ class PolicyTests(unittest.TestCase):
         policy.run(rows, quiz=True, ask=lambda _: "allow", emit=output.append)
         self.assertTrue(any("1/1" in line for line in output))
 
+    def test_retry_keeps_first_score_and_repeats_only_misses(self):
+        rows = [self.base, dict(self.base, request_id="B", role="visitor")]
+        answers = iter(["deny", "deny", "allow"])
+        output, prompts = [], []
+        def ask(prompt):
+            prompts.append(prompt)
+            return next(answers)
+        self.assertEqual(policy.run_session(rows, quiz=True, retry=True, ask=ask, emit=output.append), (["A"], []))
+        self.assertEqual(len(prompts), 3)
+        self.assertIn("First-attempt score: 1/2", output)
+        self.assertIn("Retry score: 1/1", output)
+
+    def test_retry_can_still_have_misses(self):
+        answers = iter(["deny", "deny"])
+        self.assertEqual(policy.run_session([self.base], quiz=True, retry=True, ask=lambda _: next(answers), emit=lambda _: None), (["A"], ["A"]))
+
+    def test_perfect_round_does_not_prompt_retry(self):
+        calls, output = [], []
+        def ask(prompt):
+            calls.append(prompt)
+            return "allow"
+        policy.run_session([self.base], quiz=True, retry=True, ask=ask, emit=output.append)
+        self.assertEqual(len(calls), 1)
+        self.assertTrue(any("No retry needed" in line for line in output))
+
+    def test_retry_requires_quiz(self):
+        with self.assertRaises(SystemExit) as result:
+            policy.main(["--retry-missed"])
+        self.assertEqual(result.exception.code, 2)
+
     def test_reject_malformed_csv(self):
         header = ",".join(policy.FIELDS) + "\n"
         row = "A,operator,managed,R1,R1,read,9\n"
