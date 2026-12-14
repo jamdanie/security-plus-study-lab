@@ -1,6 +1,7 @@
 """Offline evaluator for the repository's fictional rack-record policy."""
 import argparse
 import csv
+import random
 from pathlib import Path
 import sys
 
@@ -61,6 +62,13 @@ def select_requests(rows, selection=None):
     return [by_id[item] for item in ids]
 
 
+def order_requests(rows, shuffle=False, seed=None):
+    ordered = list(rows)
+    if shuffle:
+        random.Random(seed).shuffle(ordered)
+    return ordered
+
+
 def run(rows, quiz=False, ask=input, emit=print, label="First-attempt"):
     missed = []
     for row in rows:
@@ -98,11 +106,16 @@ def main(argv=None):
     parser.add_argument("--quiz", action="store_true", help="predict each decision before seeing feedback")
     parser.add_argument("--ids", help="comma-separated request IDs in the desired practice order")
     parser.add_argument("--retry-missed", action="store_true", help="retry first-attempt misses once; requires --quiz")
+    parser.add_argument("--shuffle", action="store_true", help="shuffle the selected requests")
+    parser.add_argument("--seed", type=int, help="repeat a shuffle order; requires --shuffle")
     args = parser.parse_args(argv)
+    if args.seed is not None and not args.shuffle:
+        parser.error("--seed requires --shuffle")
     if args.retry_missed and not args.quiz:
         parser.error("--retry-missed requires --quiz")
     try:
-        run_session(select_requests(load_requests(args.data), args.ids), quiz=args.quiz, retry=args.retry_missed)
+        rows = select_requests(load_requests(args.data), args.ids)
+        run_session(order_requests(rows, args.shuffle, args.seed), quiz=args.quiz, retry=args.retry_missed)
     except (OSError, ValueError) as error:
         print("Input error: " + str(error), file=sys.stderr)
         return 2

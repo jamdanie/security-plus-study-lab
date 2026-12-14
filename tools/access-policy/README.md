@@ -36,6 +36,17 @@ After the first round, the tool repeats only missed requests once. The original 
 
 The retry repeats the same cases after showing explanations, so a better score may reflect answer memory. Change one fact in a working CSV afterward and explain the new result. Neither score predicts exam readiness, and no progress is saved.
 
+## Shuffle the practice order
+
+```sh
+python tools/access-policy/check_requests.py --quiz --shuffle
+python tools/access-policy/check_requests.py --quiz --ids A,D,F --shuffle --seed 42 --retry-missed
+```
+
+Selection happens first; shuffling changes the order of the selected requests without changing their attributes or answers. An integer seed repeats the order for the same input and Python environment. Omit the seed for a fresh randomized order; a random order can occasionally match an earlier one.
+
+`--seed` requires `--shuffle`. Retry still contains only first-attempt misses. Shuffling reduces reliance on case order but does not create new questions or establish exam readiness.
+
 ## Change one fact
 
 Copy `labs/55-access-policy/requests.csv` to your own working file. Change C's requested rack to R2 and predict its new decision.

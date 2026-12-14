@@ -92,6 +92,32 @@ class PolicyTests(unittest.TestCase):
             policy.main(["--retry-missed"])
         self.assertEqual(result.exception.code, 2)
 
+    def test_shuffle_is_reproducible_without_mutating_source(self):
+        rows = [dict(self.base, request_id=str(n)) for n in range(12)]
+        before = list(rows)
+        one = policy.order_requests(rows, shuffle=True, seed=42)
+        two = policy.order_requests(rows, shuffle=True, seed=42)
+        self.assertEqual(one, two)
+        self.assertEqual(rows, before)
+        self.assertCountEqual(one, rows)
+        self.assertNotEqual(one, rows)
+
+    def test_no_shuffle_retains_selected_order(self):
+        rows = [self.base, dict(self.base, request_id="B")]
+        selected = policy.select_requests(rows, "B,A")
+        self.assertEqual(policy.order_requests(selected), selected)
+
+    def test_shuffled_quiz_keeps_correct_answers(self):
+        rows = [self.base, dict(self.base, request_id="B", role="visitor")]
+        ordered = policy.order_requests(rows, shuffle=True, seed=2)
+        answers = iter("allow" if policy.evaluate(row)[0] else "deny" for row in ordered)
+        self.assertEqual(policy.run(ordered, quiz=True, ask=lambda _: next(answers), emit=lambda _: None), [])
+
+    def test_seed_requires_shuffle(self):
+        with self.assertRaises(SystemExit) as result:
+            policy.main(["--seed", "42"])
+        self.assertEqual(result.exception.code, 2)
+
     def test_reject_malformed_csv(self):
         header = ",".join(policy.FIELDS) + "\n"
         row = "A,operator,managed,R1,R1,read,9\n"
