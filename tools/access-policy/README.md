@@ -11,7 +11,7 @@ python tools/access-policy/check_requests.py
 python tools/access-policy/check_requests.py --quiz
 ```
 
-Use `python3` if that is your system's Python command. The first command prints each decision and its reasons. Quiz mode shows a request, accepts your prediction, and then explains the decision. It reports missed request IDs and a first-attempt score. It does not save progress or predict an exam result.
+Use `python3` if that is your system's Python command. The first command prints each decision and its reasons. Quiz mode shows a request, accepts your prediction, and then explains the decision. It reports missed request IDs and a first-attempt score. By default it does not save progress, and no score predicts an exam result.
 
 The unchanged supplied data allows **A and C**. The other requests fail different conditions. All identities are assumed authenticated; the exercise evaluates authorization only.
 
@@ -34,7 +34,7 @@ python tools/access-policy/check_requests.py --quiz --ids A,D,F --retry-missed
 
 After the first round, the tool repeats only missed requests once. The original score stays unchanged; the retry has its own denominator and score. A perfect first round skips the retry. If you still miss a request, its ID remains in the retry review list.
 
-The retry repeats the same cases after showing explanations, so a better score may reflect answer memory. Change one fact in a working CSV afterward and explain the new result. Neither score predicts exam readiness, and no progress is saved.
+The retry repeats the same cases after showing explanations, so a better score may reflect answer memory. Change one fact in a working CSV afterward and explain the new result. Neither score predicts exam readiness, and progress is saved only when you request a session report.
 
 ## Shuffle the practice order
 
@@ -50,6 +50,20 @@ Selection happens first; shuffling changes the order of the selected requests wi
 ## Try fresh paired scenarios
 
 Use the [12 changed requests and worked pair key](../../labs/55-access-policy/README.md#practice-changed-scenarios) after the original set. Each pair changes one condition while retaining the same policy. This gives you new inputs without requiring a new account or live system.
+
+## Save a completed session for later review
+
+```sh
+python tools/access-policy/check_requests.py --quiz --retry-missed --report session-01.json
+```
+
+This optional local JSON file records the request IDs in practice order, first-attempt total and correct count, missed IDs, and a separately scored retry if one occurred. A skipped retry is null, not a fabricated perfect score. Format version 1 identifies the report layout.
+
+The report does not copy request attributes or credentials. Custom request IDs can still contain personal information: keep reports local and do not publish identifying IDs. The export makes no network calls.
+
+Use the saved missed IDs with `--ids A,D,F` in a later session using the same CSV. IDs refer to that dataset and can describe different requests if you edit it; the report is not a snapshot of the CSV. Keep your study input consistent when comparing results.
+
+Choose a new filename for every export. Existing reports are never overwritten. The parent folder must already exist. If a session is interrupted, no new report is saved. Delete reports when you no longer need them; there is no account or service to clean up.
 
 ## Change one fact
 

@@ -134,6 +134,35 @@ class PolicyTests(unittest.TestCase):
             self.assertFalse(allowed)
             self.assertEqual(len(reasons), 1)
 
+    def test_report_keeps_first_and_retry_scores_separate(self):
+        rows = [self.base, dict(self.base, request_id="B")]
+        report = policy.build_report(rows, ["A"], [], True)
+        self.assertEqual(report["first_attempt"], {"total": 2, "correct": 1, "missed_ids": ["A"]})
+        self.assertEqual(report["retry"], {"total": 1, "correct": 1, "missed_ids": []})
+        self.assertEqual(report["request_ids"], ["A", "B"])
+        self.assertNotIn("role", str(report))
+
+    def test_report_without_retry_or_misses_has_no_retry_score(self):
+        self.assertIsNone(policy.build_report([self.base], ["A"], [], False)["retry"])
+        self.assertIsNone(policy.build_report([self.base], [], [], True)["retry"])
+
+    def test_report_round_trip_and_no_overwrite(self):
+        import json
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "session.json"
+            report = policy.build_report([self.base], ["A"], ["A"], True)
+            policy.save_report(path, report)
+            original = path.read_text(encoding="utf-8")
+            self.assertEqual(json.loads(original), report)
+            with self.assertRaises(FileExistsError):
+                policy.save_report(path, {})
+            self.assertEqual(path.read_text(encoding="utf-8"), original)
+
+    def test_report_requires_quiz(self):
+        with self.assertRaises(SystemExit) as result:
+            policy.main(["--report", "unused.json"])
+        self.assertEqual(result.exception.code, 2)
+
     def test_reject_malformed_csv(self):
         header = ",".join(policy.FIELDS) + "\n"
         row = "A,operator,managed,R1,R1,read,9\n"

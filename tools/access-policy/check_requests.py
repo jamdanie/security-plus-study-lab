@@ -1,6 +1,7 @@
 """Offline evaluator for the repository's fictional rack-record policy."""
 import argparse
 import csv
+import json
 import random
 from pathlib import Path
 import sys
@@ -100,6 +101,32 @@ def run_session(rows, quiz=False, retry=False, ask=input, emit=print):
     return missed, []
 
 
+def build_report(rows, missed, retry_missed, retry_requested):
+    report = {
+        "format_version": 1,
+        "request_ids": [row["request_id"] for row in rows],
+        "first_attempt": {
+            "total": len(rows), "correct": len(rows) - len(missed),
+            "missed_ids": list(missed),
+        },
+        "retry": None,
+        "scope": "Fictional policy exercise; scores do not establish exam readiness.",
+    }
+    if retry_requested and missed:
+        report["retry"] = {
+            "total": len(missed), "correct": len(missed) - len(retry_missed),
+            "missed_ids": list(retry_missed),
+        }
+    return report
+
+
+def save_report(path, report):
+    # Exclusive creation also protects against a file appearing during the quiz.
+    with path.open("x", encoding="utf-8") as stream:
+        json.dump(report, stream, indent=2)
+        stream.write("\n")
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parents[2] / "labs/55-access-policy/requests.csv")
@@ -108,14 +135,22 @@ def main(argv=None):
     parser.add_argument("--retry-missed", action="store_true", help="retry first-attempt misses once; requires --quiz")
     parser.add_argument("--shuffle", action="store_true", help="shuffle the selected requests")
     parser.add_argument("--seed", type=int, help="repeat a shuffle order; requires --shuffle")
+    parser.add_argument("--report", type=Path, help="save a completed quiz as JSON to a new file")
     args = parser.parse_args(argv)
+    if args.report is not None and not args.quiz:
+        parser.error("--report requires --quiz")
     if args.seed is not None and not args.shuffle:
         parser.error("--seed requires --shuffle")
     if args.retry_missed and not args.quiz:
         parser.error("--retry-missed requires --quiz")
     try:
-        rows = select_requests(load_requests(args.data), args.ids)
-        run_session(order_requests(rows, args.shuffle, args.seed), quiz=args.quiz, retry=args.retry_missed)
+        if args.report is not None and args.report.exists():
+            raise ValueError("Report already exists; choose a new filename")
+        rows = order_requests(select_requests(load_requests(args.data), args.ids), args.shuffle, args.seed)
+        missed, retry_missed = run_session(rows, quiz=args.quiz, retry=args.retry_missed)
+        if args.report is not None:
+            save_report(args.report, build_report(rows, missed, retry_missed, args.retry_missed))
+            print("Session report saved: " + str(args.report))
     except (OSError, ValueError) as error:
         print("Input error: " + str(error), file=sys.stderr)
         return 2
