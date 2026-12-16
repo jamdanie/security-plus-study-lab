@@ -1,33 +1,44 @@
-# Build a review session around one weak section
+# Make one confusing topic less confusing
 
-This is a suggested workflow, not a validated passing formula. Adjust the time and difficulty to your needs.
+Choose one question you cannot explain yet. “I need to study security” is hard to finish. “Why doesn't a successful backup prove recovery will work?” gives you something specific to work out.
 
-## A 25-minute session
+This is a suggested study routine. Adjust it to your time and the topic; it is not a passing formula.
 
-| Time | Action | Output |
+## A 25-minute session you can actually finish
+
+| Time budget | Try this | Keep this result |
 |---|---|---|
-| 0–3 minutes | Choose one weak topic from the contents | State the question you cannot yet answer |
-| 3–10 minutes | Read its example and close the page | Explain the decision in your own words |
-| 10–18 minutes | Attempt the linked exercise or questions | Record choices before opening answers |
-| 18–23 minutes | Review errors and guesses | Explain why the nearest alternative fails |
-| 23–25 minutes | Set the next check | Choose a changed scenario to explain later |
+| 3 minutes | Pick a weak distinction from the [quick comparisons](quick-comparisons.md) | One question you want to answer |
+| 7 minutes | Read its worked example, then close it | Your explanation without copied wording |
+| 8 minutes | Attempt the exercise or questions | Your choices before opening the key |
+| 5 minutes | Review errors and correct guesses | The condition that decided each answer |
+| 2 minutes | Change one fact | A new prediction to revisit later |
 
-Use the [table of contents](contents.md) to find the route. If a term is blocking you, open the linked short concept page rather than restarting an entire course.
+Need a starting point? Use the [time-and-format routes](start-here.md). You do not have to restart an entire course because one term is getting in the way.
 
-## Record the useful part of a mistake
+## Keep the useful part of the mistake
 
-Write a local note with the topic, question reference, missed requirement, corrected explanation, and next verification. Avoid copying only an answer letter.
+An answer letter is a poor note on its own. Try this instead:
 
-Example: "I selected encryption because the file was important. The requirement was public verification of a signer, so a digital signature with a trusted key fits. Next I will explain what changes if the file must also remain private."
+“I chose encryption because the file sounded important. The question asked for public verification of a signer. I need a signature and a trusted identity binding. If the file also needs privacy, that adds another requirement.”
 
-That example is fictional; no learner result has been recorded.
+That is a fictional correction. The useful part is the connection between the requirement and the mechanism.
 
-## When the question is correct but uncertain
+Use the [learning-note format](hands-on-notes.md) for your own observations. If you ran the [access-policy quiz](../tools/access-policy/README.md), its optional local report keeps missed request IDs and first-attempt/retry scores. Add your explanation alongside those results.
 
-Mark it as a guess. Explain why the answer meets the stated scope and why one plausible alternative does not. Being able to recognize a remembered answer is weaker evidence than explaining a changed example.
+## Make a second attempt count
 
-## Broaden after targeted review
+A higher score on the same questions may mean you remember the answers. Try one changed fact before moving on:
 
-Return to a mixed set periodically to practice changing topics. Use the [exam alignment](exam-alignment.md) to avoid ignoring domains just because the repository has fewer pages about them. Short-set scores cannot establish full exam readiness.
+- Keep the recovery time the same, but use an older data point.
+- Keep the role the same, but request a different rack.
+- Keep the alert, but add a blocking action.
+- Keep the file name the same, but change its bytes.
 
-[Practice directory](../practice-tests/README.md) · [Quick comparisons](quick-comparisons.md)
+Then explain what changed in your decision. The linked guides provide worked examples for these distinctions.
+
+## Come back to the wider exam
+
+After focused review, try a mixed set to practice switching topics. Compare your study plan with the [version-specific exam map](exam-alignment.md), including domains that have fewer pages here. Page counts and short quiz scores do not establish complete coverage or readiness.
+
+[Practice directory](../practice-tests/README.md) · [Clickable contents](contents.md)

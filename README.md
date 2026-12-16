@@ -29,7 +29,17 @@ Use the [question-based mission selector](resources/mission-selector.md) to choo
 
 ## How a section works
 
-Read the explanation, predict the worked example, and answer its hidden-answer check. Follow the section's exercise or question link. For an error or correct guess, explain why the nearest alternative does not meet the requirement.
+Start with a situation you can picture, then make a decision before opening the answer. Each topic connects the explanation to an exercise or questions. If you guess correctly, review the reasoning too: the next scenario may change the detail that made your answer work.
+
+| Start with this situation | Open |
+|---|---|
+| You renamed a download. Should its hash change? | [Hashing](study-guides/hashing.md) |
+| An urgent support message asks for a password | [Phishing](study-guides/phishing.md) |
+| A setting differs from the approved reference | [Baselines](study-guides/secure-baselines.md) |
+| The alert sounded, but traffic kept moving | [Security controls](study-guides/security-controls.md) |
+| The backup exists, but can the service return? | [Recovery](study-guides/backup-and-recovery.md) |
+
+The situations are fictional study examples. Use the worked answer to check the deciding condition, then change one fact and try again.
 
 The [study index](study/README.md) now brings all twenty main guides and thirty-two practice sets into one place. Short pages add authentication factors, password storage, federation, certificate trust, data states, web attacks, mobile deployment, and local PowerShell event review.
 
@@ -66,7 +76,7 @@ Try [PowerShell file hashing](labs/01-file-hashing/README.md), the [Python hash 
 
 The existing objective reference is SY0-701 version 5.0. CompTIA also publishes SY0-801 objectives; see the [version comparison](study/exam-alignment.md#exam-version-check) and match your registration before using these mappings. Coverage is partial. The existing short question sets are not full weighted mock exams, and their scores do not establish readiness.
 
-Exercises remain ready to try unless a learner records actual results. A performance-style task here is an original offline exercise, not a reproduction of CompTIA's interface. The rack power challenge runs locally. A hosted website, hosted services, and an automated GitHub workflow are not implemented.
+Exercises remain ready to try unless a learner records actual results. A performance-style task here is an original offline exercise, not a reproduction of CompTIA's interface. The rack power challenge runs locally. The [study-checks workflow](.github/workflows/study-checks.yml) runs content and tool checks on pushes and pull requests. A hosted study website and hosted learning services are not implemented.
 
 ## Textbook and sources
 

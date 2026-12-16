@@ -2,6 +2,18 @@
 
 This repository's objective mappings are for **SY0-701**. CompTIA also publishes [SY0-801 objectives, version 2.0](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/efe4d00ab0b7980a594b83edf67db802/CompTIA_Security__SY0-801_Exam_Objectives__2.0_.pdf). Match your registered exam code before treating objective numbers or domain weights as your study plan. See the [version and alignment notes](exam-alignment.md).
 
+## Start with a situation
+
+| If this question catches your attention | Try |
+|---|---|
+| Why did a renamed file keep its hash? | [Hashing with a prediction check](../study-guides/hashing.md) |
+| Can a support message verify itself? | [Phishing and trusted contact routes](../study-guides/phishing.md) |
+| Does an alert mean an attack was blocked? | [Controls by action and purpose](../study-guides/security-controls.md) |
+| A backup restored. Which clock do I measure? | [Recovery with a worked timeline](../study-guides/backup-and-recovery.md) |
+| The setting changed. Is that automatically an attack? | [Baselines and exception conditions](../study-guides/secure-baselines.md) |
+
+Choose one, make the prediction, and check the hidden answer. If you want a quick mixed warm-up, try the [four comparison cases](quick-comparisons.md#make-the-call-before-opening-the-key).
+
 ## Choose by time and format
 
 Times below are suggested session budgets, not measured completion times.

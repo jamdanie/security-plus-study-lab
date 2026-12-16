@@ -1,6 +1,6 @@
 # Quick comparisons
 
-Use this as a route back to the explanation, not a substitute for it. The distinctions summarize this repository's worked examples.
+Two answers can sound reasonable until you spot the detail that separates them. Use the table to find that detail, then follow its guide for a worked example. These comparisons summarize the repository's original scenarios.
 
 | Pair | First distinction | Check the scenario for | Read |
 |---|---|---|---|
@@ -18,6 +18,32 @@ Use this as a route back to the explanation, not a substitute for it. The distin
 | Patch installation / validated remediation | Job outcome / evidence the weakness is addressed | Has a suitable follow-up check occurred? | [Vulnerabilities](../study-guides/vulnerability-management.md) |
 
 RPO means recovery point objective; RTO means recovery time objective; VLAN means virtual local area network.
+
+## Make the call before opening the key
+
+For each fictional case, name the distinction you would use. You do not need an answer letter.
+
+| Case | What happened? | What does the question need? |
+|---|---|---|
+| A | A file's name changed; its bytes did not | Predict the content hash using the same algorithm |
+| B | Software warned an analyst but left traffic flowing | Identify the purpose directly demonstrated |
+| C | Data was restored, but it is older than the allowed recovery point | Identify which recovery objective needs review |
+| D | A support exception is within its time window, but required logging is off | Decide whether every exception condition is satisfied |
+
+<details>
+<summary>Compare your reasoning</summary>
+
+A: the content hash stays the same. The input bytes did not change.
+
+B: detective purpose is shown. Alerting alone does not demonstrate prevention.
+
+C: the recovery point objective needs review. A completed restore does not make an old recovery point recent.
+
+D: the exception is not fully satisfied. Passing its time condition does not satisfy the separate logging condition.
+
+</details>
+
+Choose one row and change the deciding fact. Explain the new result before rereading the guide.
 
 ## Use a comparison
 
