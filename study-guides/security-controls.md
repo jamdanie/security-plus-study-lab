@@ -1,67 +1,50 @@
-# Security controls: how it works versus what it does
+# Security controls: the alert sounded. Did anything stop?
 
-Ask two questions: "How is the protection implemented?" and "What purpose does it serve?" Those are different classifications.
+A monitoring tool reports repeated failed sign-ins. An analyst sees the alert, but the connection remains open. What did the described component accomplish?
 
-## Implementation categories
+It detected activity. Calling the product a security tool does not establish that it prevented the next attempt.
 
-| Category | Study meaning | Fictional example |
-|---|---|---|
-| Technical | Enforced through system mechanisms | Software denies access without the required permission |
-| Managerial | Direction and oversight | Management approves an access-review policy |
-| Operational | People carry out a security process | Staff follow a verification checklist during account recovery |
-| Physical | Protects physical access or assets | A locked equipment cage |
+## Ask two separate questions
 
-A control can involve several mechanisms. Classify the component described in the question rather than every part of a whole program.
+How is the control implemented? What is its stated purpose?
 
-## Purposes
+| Implementation category | Example |
+|---|---|
+| Technical | Software enforces a permission check |
+| Managerial | Management approves an access-review policy |
+| Operational | Staff carry out a verification process |
+| Physical | A locked cage restricts access to equipment |
 
-| Type | What it is intended to do | Example in the stated role |
-|---|---|---|
-| Preventive | Stop an unwanted action | A rule blocks an unapproved connection |
-| Detective | Identify activity or a condition | An alert reports an attempted connection |
-| Corrective | Address a problem after it occurs | A recovery process restores a damaged configuration |
-| Deterrent | Discourage an action | A warning notice discourages unauthorized entry |
-| Directive | State required behavior | A policy requires approval before granting access |
-| Compensating | Provide an approved alternative with comparable protection | An assessed alternative addresses a requirement the normal control cannot meet |
+These categories describe mechanisms. The purpose depends on what the scenario says the component does.
 
-A compensating control is not merely any extra protection or any temporary workaround. It must be evaluated against the intended protection and applicable approval requirements.
+| Purpose | Example in that role |
+|---|---|
+| Preventive | A rule blocks an unapproved connection |
+| Detective | An alert reports the attempt |
+| Corrective | A recovery process repairs a damaged configuration |
+| Deterrent | A warning discourages unauthorized entry |
+| Directive | A policy states that approval is required |
+| Compensating | An assessed, approved alternative addresses a requirement the normal control cannot meet |
 
-## Worked decision
+A compensating control needs evaluation against the intended protection. Calling any extra safeguard a compensating control skips that requirement.
 
-A monitoring system reports repeated failed logins. The component described is technical because software performs it, and detective because its stated function is to identify activity.
+## Your turn: classify the alert
 
-Now add an automated rule that blocks the next attempt. That blocking component has a preventive function. Do not assume "monitoring product" means every action it performs has the same purpose.
-
-A visible camera may discourage entry and record evidence. If the question asks about reviewing its recordings, focus on the detective use. If it asks about discouraging entry, focus on deterrence. Some prompts need more context; the device name alone may not settle the purpose.
-
-## Ready to move on?
-
-Classify an access-denial rule by both implementation and purpose. Then explain why an alert does not necessarily block an action.
-
-Try the [control-selection exercise](../labs/12-control-selection/README.md) and [practice questions](../practice-tests/controls-07.md).
-
-Objective connection: partial SY0-701 1.1 coverage. [Exam map](../study/exam-alignment.md).
-
-## Classify the component described
-
-Ask separately how a control is implemented and what function is emphasized. An application may both alert and block, but those are distinct actions. Do not let the product name answer both questions.
-
-### Try it without the answer
-
-Software alerts an analyst but leaves the connection open. Which purpose is directly shown?
+Software notifies an analyst and leaves the connection open. Give one implementation category and one purpose.
 
 <details>
-<summary>Explanation</summary>
+<summary>Work through the answer</summary>
 
-Detection. The software implementation is technical, but the described alert does not itself prevent the connection.
+Technical implementation, detective purpose. Software performs the alerting, and the stated action identifies activity. The prompt has not described blocking.
 
 </details>
 
+## Change the action, reconsider the purpose
 
-## Sources
+Now the tool automatically blocks the next prohibited connection. That blocking component has a preventive purpose. The same product can perform several actions; classify the one the question emphasizes.
 
-- [NIST: Technical controls](https://csrc.nist.gov/glossary/term/Technical_Controls).
-- [NIST: Compensating controls](https://csrc.nist.gov/glossary/term/compensating_controls).
-- [CompTIA SY0-701 objectives](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf), objective 1.1.
+A visible camera offers another example. Reviewing its recording concerns detection. A prompt about discouraging entry emphasizes deterrence. If the device name is all you know, ask for its use before forcing a classification.
 
-Classifications here follow the stated function of each original example.
+Try the [control-selection exercise](../labs/12-control-selection/README.md) and [five original questions](../practice-tests/controls-07.md). Underline the action verb in each scenario before choosing a label.
+
+Sources: [NIST technical controls](https://csrc.nist.gov/glossary/term/Technical_Controls), [NIST compensating controls](https://csrc.nist.gov/glossary/term/compensating_controls), and [CompTIA SY0-701 objectives, 1.1](https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf). Examples are fictional, original, and classified by their stated function.

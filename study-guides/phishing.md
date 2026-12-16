@@ -1,39 +1,39 @@
-# Phishing: verify the request, not just its appearance
+# Phishing: the message wants you to hurry
 
-Phishing messages try to persuade someone to reveal information or take an unsafe action while appearing trustworthy. A familiar logo or display name does not establish who sent a message.
+“Your study account closes in ten minutes. Confirm your password now.”
 
-Look at the request: Does it unexpectedly ask for credentials, financial information, an attachment to be opened, or immediate action? Urgency is a warning sign to investigate, not proof by itself. Correct grammar does not establish legitimacy.
+That fictional message gives you a deadline and a task. The useful question is whether the request is legitimate, not whether its logo looks convincing.
 
-Avoid using the suspicious message's links or phone number to verify itself. Use a known bookmark, official application, or independently obtained contact information. Follow your organization's reporting process.
+Phishing tries to get someone to disclose information or take an unsafe action through a deceptive request. Familiar names, polished grammar, and branding do not establish the sender's identity.
 
-Do not reply with a password or send a credential as proof that you own an account. If you already entered credentials or approved an unexpected request, report what happened promptly through a trusted channel and follow the service's recovery process.
+## Pause at the requested action
 
-## A fictional example
+Look for what the message asks you to do: provide a credential, approve an unexpected sign-in, open a file, send money, or use a supplied link. Urgency is a reason to investigate, not proof of phishing by itself.
 
-A message says the shared study account will close in ten minutes unless you confirm a password. The display name says "Study Support," but that alone is not identity verification. Open the service through a known route and check with the responsible team.
+| Tempting shortcut | A better check |
+|---|---|
+| “The logo looks right.” | Open the service through a known bookmark or official app |
+| “I'll call the number in the attachment.” | Use an already trusted contact route or independently obtained official information |
+| “The grammar is perfect.” | Verify the request and sender through a trusted route |
+| “I'll send my password to prove it's me.” | Keep the password private and follow the service's approved process |
 
-The goal is to verify whether the request is legitimate before disclosing information, not to decide from spelling alone.
+## Your turn: a helpful support number
 
-Try the [message-triage exercise](../labs/09-message-triage/README.md).
-
-## Verify through a different trust path
-
-Treat the request and the verification route separately. A suspicious message should not supply the only phone number or link used to establish its own legitimacy. Familiar branding does not close that gap.
-
-### Try it without the answer
-
-A message tells you to call a number in its attachment to confirm a password request. Is that independent verification?
+The message says, “Unsure? Call our support number in the attachment.” Does calling it independently verify the message?
 
 <details>
-<summary>Explanation</summary>
+<summary>Work through the answer</summary>
 
-No. Use an already trusted contact route or independently obtained official support information. Do not disclose the password.
+No. The message supplied both the request and its supposed verification route. Obtain the contact information independently or use a route you already trust.
 
 </details>
 
+## If you already acted
 
-## Source
+Report what happened promptly through a trusted channel and follow the organization's or service's recovery process. Describe the action you took: opened a file, entered a password, or approved a request. Accurate details help the responsible team decide what to investigate.
 
-[CISA: Avoid Phishing Scams with Three Simple Tips](https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf), warning signs and reporting guidance.
+The point of reporting is to get the response moving. You do not need to settle the entire cause yourself first.
 
-This is original supporting material.
+Try the [message-triage exercise](../labs/09-message-triage/README.md). For each case, name the requested action and the route you would use to check it.
+
+Source: [CISA: phishing tip sheet](https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf). Examples are fictional and original. Partial SY0-701 2.2 and 5.6 practice; see the [exam map](../study/exam-alignment.md).

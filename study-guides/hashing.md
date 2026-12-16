@@ -1,32 +1,47 @@
-# Hashing: checking whether a file changed
+# Hashing: did the file change, or just its name?
 
-A cryptographic hash function takes input and produces a fixed-length value called a hash or message digest. SHA-256 means Secure Hash Algorithm with a 256-bit output.
+You download a lab file, rename it so you can find it later, and calculate its hash again. Should the result change? Predict before reading on.
 
-If you hash the same bytes with the same algorithm, you get the same result. Changing the contents should produce a different result. Renaming a file without changing its bytes does not change its content hash.
+A content hash measures the file's bytes. Renaming the file does not change those bytes, so the hash stays the same when you use the same algorithm.
 
-Hashing is useful for checking integrity. Encryption protects confidentiality and can be reversed with the appropriate key. Hashing is not encryption and has no decryption key.
+## What the tool actually gives you
 
-A matching hash is only as useful as the reference you trust. If someone replaces a download and the published hash, comparing the two will not establish that the download is safe. Hash collisions are possible because different inputs can produce the same output; secure algorithms make finding useful collisions computationally difficult.
+A cryptographic hash function produces a fixed-length message digest. SHA-256 means Secure Hash Algorithm with a 256-bit output. Its digest is useful for comparing content, not reading it back later.
 
-Try the [Windows hashing exercise](../labs/01-file-hashing/README.md), then review the [original Anki cards](../anki/README.md).
+| You change this | Expected result |
+|---|---|
+| Filename only | Same content hash |
+| A word inside the file | Normally a different hash |
+| Line endings or text encoding | A different hash if the bytes change |
+| Nothing, then run the same algorithm again | Same hash |
 
-## Predict before you calculate
+Different inputs can have the same hash; that is a collision. A secure algorithm makes finding useful collisions computationally difficult. A matching digest is evidence to assess alongside the trustworthiness of the reference.
 
-Treat the file's bytes as the input. A rename changes its path, not necessarily its contents. An editor can change line endings or encoding even when the visible wording looks identical.
+## The download check that can fool you
 
-### Try it without the answer
+In this fictional example, someone replaces both a download and the hash displayed beside it. Your calculation matches the displayed value. You have checked agreement with that reference, but you have not established that the reference came from a trusted publisher.
 
-Two files look identical in an editor but have different hashes under the same algorithm. What can you conclude?
+Ask where the reference came from before treating a match as a safety verdict.
+
+## Your turn: two files look identical
+
+Two files display the same words, but their SHA-256 hashes differ. Which conclusion fits?
+
+- Their bytes differ.
+- One definitely contains malware.
+- The hash identifies who edited them.
 
 <details>
-<summary>Explanation</summary>
+<summary>Work through the answer</summary>
 
-Their bytes differ. The mismatch alone does not identify malware, the author, or the reason for the difference. Investigate encoding, line endings, or other changes.
+Their bytes differ. An editor might have changed encoding or line endings. The mismatch does not identify malware, an editor, or the cause. Investigate the difference.
 
 </details>
 
+## Change the requirement
 
-## Sources
+If someone asks you to keep a file private, a digest alone does not meet that request. Encryption protects confidentiality and supports recovery with the appropriate key. Hashing has no decryption key.
 
-- [Microsoft: Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-5.1)
-- [Project references](../resources/README.md)
+Try [Windows file hashing](../labs/01-file-hashing/README.md) or the [Python hash checker](../labs/03-python-hash-checker/README.md), then use the [three original cards](../anki/hashing.txt). Explain what the result proves before naming a cause.
+
+Source: [Microsoft Get-FileHash documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-5.1). The examples and questions are original. Partial SY0-701 1.4 practice; see the [exam map](../study/exam-alignment.md).

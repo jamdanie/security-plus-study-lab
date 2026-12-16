@@ -1,60 +1,43 @@
-# Backup and recovery: saving data is only part of the job
+# Backup and recovery: the copy exists. Can the service return?
 
-A backup is useful when it can restore the required information and support getting the service working again. A successful backup job does not establish that a full recovery will succeed.
+A backup job says “successful.” That is useful evidence about the job, but the team still needs to recover the required data and make the service work.
 
-## Two objectives to keep separate
+Think through the recovery as a task: obtain a usable copy, restore what is needed, reconnect dependencies, and verify the functions people rely on.
 
-| Objective | Question it helps answer | Example requirement |
+## Two clocks, two questions
+
+| Objective | Question | Fictional requirement |
 |---|---|---|
-| Recovery point objective (RPO) | How far back can the recovered data be? | Recover data to within one hour before the outage |
-| Recovery time objective (RTO) | How long can recovery take? | Restore the required service within four hours |
+| Recovery point objective (RPO) | How far back can the recovered data be? | No more than 30 minutes before disruption |
+| Recovery time objective (RTO) | How long can recovery take? | Validated service within three hours |
 
-RPO concerns the recovery point. RTO concerns recovery duration. The examples are fictional business requirements, not universal targets.
+A backup schedule is a plan. The usable recovery point and actual recovery duration are evidence to compare with that plan.
 
-Actual data age and actual recovery time are measurements to compare with the objectives. Scheduling hourly backups alone does not prove an RPO is met: jobs can fail, copies can be incomplete, or the latest usable copy can be older.
+## Your turn: work backward and forward
 
-## Copies and access paths
-
-File synchronization may copy deletions or unwanted changes to another location. Version history and independent backups can help, depending on retention and protection.
-
-Offline backups are disconnected from the active environment. Immutable storage restricts changes or deletion under its retention controls. These are different properties. Verify how access, retention, and administrative privileges work in the chosen system.
-
-Protect backup confidentiality and make sure recovery staff can obtain required keys through an approved process. An encrypted copy is not recoverable if the required key is unavailable.
-
-## Test the recovery
-
-A useful test checks that selected data can be restored and the required application functions work. Record the recovery point, elapsed time, missing dependencies, and results. Test in an appropriate isolated environment, without replacing production data.
-
-Recovery may require identities, configuration, application software, licenses, and keys in addition to files. Restoring data also does not undo information theft that happened before an outage.
-
-Try the [recovery-planning exercise](../labs/08-recovery-objectives/README.md).
-
-## Read the timeline in two directions
-
-For data loss, compare the outage time with the latest usable data point. For recovery duration, compare the outage with validated service restoration under the question's stated measurement. A scheduled job is not necessarily a usable recovery point.
-
-### Try it without the answer
-
-An outage starts at 10:00. Usable data is from 09:40 and service returns at 12:00. RPO is 30 minutes and RTO is three hours. Are both met?
+The disruption starts at 10:00. Usable data is from 09:40. Validated service returns at 12:00. Does the result meet both requirements above?
 
 <details>
-<summary>Explanation</summary>
+<summary>Work through the answer</summary>
 
-Yes under these assumptions: the data point is 20 minutes old and recovery takes two hours. RPO means recovery point objective; RTO means recovery time objective.
+Yes under the supplied conditions. Work backward from 10:00 to 09:40: the data point is 20 minutes old, within the 30-minute RPO. Work forward from 10:00 to 12:00: recovery takes two hours, within the three-hour RTO.
+
+Now change only the usable point to 09:00. Recovery time still passes, but the data point is too old. One passing measurement does not cancel the other failure.
 
 </details>
 
+## The missing piece might be outside the backup
 
-## Choose a recovery location
+A restored database may still need an identity service, application configuration, a license, or an encryption key. A restore test should check the required application functions as well as file recovery.
 
-Use the [hot, warm, and cold site explanation](../concepts/recovery-sites.md) to compare readiness. Then try the [five-candidate exercise](../labs/53-recovery-site-selection/README.md) or [four-round selection game](../resources/recovery-site-game.md). Compare recovery duration, usable data age, and tested user capacity separately; a readiness label does not establish that all three requirements pass.
+In a fictional exercise, the team restores an encrypted copy but cannot obtain its required key. Possessing that copy is not enough to recover the information.
 
-[Six review questions](../practice-tests/recovery-sites-30.md) · [Three Anki cards](../anki/recovery-sites.txt)
+## Compare copies by their exposure
 
-## Sources
+Synchronization can carry deletions or unwanted edits to another location. Offline backups are disconnected from the active environment. Immutable storage restricts changes or deletion under its retention controls. Verify the actual access and retention rules; these properties are not interchangeable.
 
-- [NIST: Recovery point objective](https://csrc.nist.gov/glossary/term/recovery_point_objective).
-- [NIST: Recovery time objective](https://csrc.nist.gov/glossary/term/recovery_time_objective).
-- [CISA: StopRansomware Guide](https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf), backup protection and recovery testing guidance.
+Test in an appropriate isolated environment. Record the usable data point, elapsed time, missing dependencies, and functional checks. Restoring service also does not undo information theft that occurred before the outage.
 
-Original supporting material. Partial objective connections appear in the [exam map](../study/exam-alignment.md).
+Try the [recovery-timeline exercise](../labs/08-recovery-objectives/README.md), then [choose a recovery site](../labs/53-recovery-site-selection/README.md). The [site-selection game](../resources/recovery-site-game.md) changes the requirements so you must decide again.
+
+Sources: [NIST RPO](https://csrc.nist.gov/glossary/term/recovery_point_objective), [NIST RTO](https://csrc.nist.gov/glossary/term/recovery_time_objective), and [CISA StopRansomware Guide](https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf). Examples are original. Partial SY0-701 3.4 practice; [exam map](../study/exam-alignment.md). [Six site questions](../practice-tests/recovery-sites-30.md) · [Recovery cards](../anki/backup-and-recovery.txt).
