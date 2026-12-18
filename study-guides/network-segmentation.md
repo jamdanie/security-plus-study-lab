@@ -1,5 +1,9 @@
 # Network segmentation: separate devices, then control the connections
 
+The study center has a guest Wi-Fi network and a staff network. They have different names and different VLANs. A guest can still open the staff application. What should you inspect first?
+
+Start with the path and enforced rule, then compare it with the access requirement. The network label alone cannot settle that question.
+
 ## Start with the traffic requirement
 
 Ask: "Which source should reach which destination, using which service?"
@@ -49,8 +53,6 @@ A rule can match a source, destination, protocol, and destination port. An acces
 
 TCP means Transmission Control Protocol. UDP means User Datagram Protocol. HTTPS means Hypertext Transfer Protocol Secure and commonly uses TCP destination port 443. A port number alone does not prove which application is running or whether its traffic is safe.
 
-For a first-match rule set, evaluation stops at the first matching rule. A broad permit above a specific deny can make the deny ineffective. Rule processing varies by product, so check the platform's actual behavior.
-
 ## Default deny
 
 Default deny means traffic without an explicit allow rule is blocked. It gives you a reason to identify required connections before opening access. It still needs testing so legitimate work is not interrupted.
@@ -80,6 +82,23 @@ No. Test the guest request against the applicable rule order and scope. Staff su
 
 </details>
 
+
+## At the study center: a repair that only partly works
+
+The requirement says only staff may reach the application server. Someone moves the guest deny above the broad permit in the worked table. Guests are now blocked. A separate contractor network still matches the broad permit.
+
+Did the change satisfy the whole requirement?
+
+<details>
+<summary>Trace the remaining source</summary>
+
+No. Blocking guests fixes that observed path, but “only staff” also excludes contractors in this fictional policy. Narrow the permitted source to staff and verify permitted staff traffic plus prohibited guest and contractor traffic.
+
+</details>
+
+The deciding words are “only staff.” A successful staff test and a failed guest test can both be true while another source remains over-permitted.
+
+Use the [guest-policy worksheet](../labs/25-guest-policy/README.md) to practice naming source, destination, protocol, and service before choosing a rule. The story is a supplied scenario, not a tested network configuration.
 
 ## Sources
 

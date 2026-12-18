@@ -1,5 +1,7 @@
 # Incident response: limit harm and keep useful evidence
 
+The study-center dashboard reports an unusual sign-in. One person wants to rebuild the workstation immediately; another wants to ignore it because the user is busy. Before choosing either, work out what is known and what the response team is trying to accomplish.
+
 An alert is a signal to assess. An incident determination requires context and the organization's criteria. A suspicious login alone does not establish the full scope of a compromise.
 
 ## Know the purpose of each action
@@ -42,6 +44,25 @@ No. Isolation can contain communication without removing the foothold. Investiga
 
 </details>
 
+
+## At the study center: write the next handoff
+
+In this fictional update, an endpoint has been isolated through the approved response process. The team confirms that a persistence mechanism remains on it. The manager asks, “Can we call this cleaned up?”
+
+Write a two-sentence handoff before opening the answer. Include the action completed, its immediate purpose, and what remains unresolved.
+
+<details>
+<summary>One supported handoff</summary>
+
+“The endpoint was isolated to limit its communication. Persistence remains, so investigation and removal are still required before the team validates recovery.”
+
+Isolation supports containment here. It does not establish eradication, and the supplied facts do not establish that other systems are unaffected.
+
+</details>
+
+Change the update: the service is restored and functional tests pass, but the original access path remains open. Explain why service recovery and closing the access path still need separate evidence.
+
+Try the [evidence-handoff exercise](../labs/40-evidence-handoff/README.md). Keep the observed facts separate from your explanation of the cause.
 
 ## Source
 

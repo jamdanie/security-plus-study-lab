@@ -1,5 +1,7 @@
 # Identity and access: who are you, and what can you do?
 
+Maya, a fictional study-center employee, moves from billing to scheduling. Her sign-in still works, and so does her old billing export. The new job title looks right. The permissions need another look.
+
 ## Start with two questions
 
 "Who are you?" is an authentication question. "Can you do this action on this resource?" is an authorization question.
@@ -79,6 +81,21 @@ No. Remove or revise the unnecessary effective grant through the approved proces
 Try the [eight-request policy worksheet](../labs/55-access-policy/README.md) and [five-gate paper game](../resources/access-policy-game.md). Each request combines a role, device status, rack assignment, action, and time. The exercise makes you evaluate every condition rather than treating a successful login as permission.
 
 [Short explanation](../concepts/access-policy-decisions.md) · [Six original questions](../practice-tests/access-policy-32.md)
+
+## At the study center: the old shortcut still works
+
+Maya's scheduling screen hides the billing-export button. She can still open an old saved export link. Has the interface change removed her access?
+
+<details>
+<summary>Follow the permission, not the button</summary>
+
+No. Hiding a button changes the interface. The service handling the export must check whether Maya is allowed to perform that action. Review direct and inherited grants, remove billing-only access through the approved process, and verify that scheduling still works while the export is denied.
+
+</details>
+
+Now change one fact: Maya still needs to read selected billing records for an approved task, but no longer needs bulk exports. Removing every billing permission could interrupt that work. Identify the resource and action she needs before deciding which grants to change.
+
+Try the [offline access-policy quiz](../tools/access-policy/README.md). Change the requested action while keeping the same identity and explain why the answer changes. The story is original and fictional.
 
 ## Sources
 

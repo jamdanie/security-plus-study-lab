@@ -1,5 +1,7 @@
 # Risk management: explain the decision
 
+The study center can spend money on a new safeguard, stop a risky activity, or retain a documented risk. “Buy the tool” is not the whole decision. Ask what loss matters, what the safeguard changes, and who can approve the remaining risk.
+
 A threat is a potential cause of harm. A vulnerability is a weakness that could be exploited. Risk considers the likelihood and consequences of a harmful event in context.
 
 For example, an unsupported booking server is a weakness; an attacker exploiting it is a threat scenario. The risk depends on exposure, data, service importance, and existing protections.
@@ -51,6 +53,29 @@ $10,000 × 0.20 = $2,000 per event. $2,000 × 0.5 = $1,000 per year in this simp
 
 </details>
 
+
+## At the study center: make the numbers explain themselves
+
+Use the fictional control comparison above: annualized loss expectancy falls from $1,000 to $300, and the control costs $600 each year.
+
+| Step | Calculation | Unit |
+|---|---|---|
+| Estimated reduction | $1,000 − $300 = $700 | Dollars per year |
+| Reduction above annual control cost | $700 − $600 = $100 | Dollars per year |
+| Loss estimate remaining after the control | $300 | Dollars per year |
+
+Does that mean the organization is guaranteed to make $100 next year?
+
+<details>
+<summary>Read the estimate carefully</summary>
+
+No. The inputs are estimates and the model is simplified. The $100 is the estimated reduction above annual cost under those assumptions. It is not guaranteed profit or a prediction of when an incident will happen.
+
+</details>
+
+Change only the annual control cost to $900. The estimated reduction is still $700, now $200 below cost. That changes this comparison, but it does not establish that the organization can ignore a safety, business, or contractual requirement.
+
+Try the [risk-response decisions](../labs/45-risk-response/README.md). Name the response and remaining consequence before discussing whether a purchase is justified.
 
 ## Source
 
