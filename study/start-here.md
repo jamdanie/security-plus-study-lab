@@ -6,6 +6,11 @@ This repository's objective mappings are for **SY0-701**. CompTIA also publishes
 
 | If this question catches your attention | Try |
 |---|---|
+| The employee changed jobs. Why does an old export still work? | [Permissions and the saved-link case](../study-guides/identity-and-access.md#at-the-study-center-the-old-shortcut-still-works) |
+| Guests are blocked. Does that mean only staff can connect? | [Rule scope and the remaining source](../study-guides/network-segmentation.md#at-the-study-center-a-repair-that-only-partly-works) |
+| The endpoint is isolated. Is it cleaned up? | [Response handoff](../study-guides/incident-response.md#at-the-study-center-write-the-next-handoff) |
+| The installer succeeded. Can the finding be closed? | [Patch evidence](../study-guides/vulnerability-management.md#at-the-study-center-the-installer-says-success) |
+| Is a $100 estimated benefit guaranteed profit? | [Risk calculations with units](../study-guides/risk-management.md#at-the-study-center-make-the-numbers-explain-themselves) |
 | Why did a renamed file keep its hash? | [Hashing with a prediction check](../study-guides/hashing.md) |
 | Can a support message verify itself? | [Phishing and trusted contact routes](../study-guides/phishing.md) |
 | Does an alert mean an attack was blocked? | [Controls by action and purpose](../study-guides/security-controls.md) |

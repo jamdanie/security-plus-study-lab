@@ -52,3 +52,17 @@ A statement that a backup restored successfully does not establish that stolen i
 For each pair, invent a small change to the scenario that would make the other concept relevant. Then try [Requirement review 12](../practice-tests/requirement-review-12.md).
 
 [Contents](contents.md)
+
+## Take a second shift at the study center
+
+These original fictional prompts connect several guides. Try a short explanation without answer choices, then compare with the linked worked case.
+
+| Situation | Explain before opening the case |
+|---|---|
+| A former billing employee can still use a saved export link | [Why hiding the button did not settle authorization](../study-guides/identity-and-access.md#at-the-study-center-the-old-shortcut-still-works) |
+| The guest deny works, but a contractor source is still permitted | [Why “only staff” needs a broader check](../study-guides/network-segmentation.md#at-the-study-center-a-repair-that-only-partly-works) |
+| An isolated endpoint still has persistence | [What containment accomplished and what remains](../study-guides/incident-response.md#at-the-study-center-write-the-next-handoff) |
+| A patch job succeeds, but the follow-up finding remains | [Which evidence belongs in the ticket](../study-guides/vulnerability-management.md#at-the-study-center-the-installer-says-success) |
+| A control reduces estimated annual loss by $700 and costs $900 per year | [Why the simplified comparison is $200 below cost](../study-guides/risk-management.md#at-the-study-center-make-the-numbers-explain-themselves) |
+
+This is a discussion route, not a scored mock exam. Pick the case you found hardest, change one condition, and explain the new decision.
